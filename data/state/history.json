@@ -1,42 +1,5 @@
 [
   {
-    "title": "题材轮动加剧，国产算力逆势走强，关注机器人、AI漫剧修复强度 - 财联社",
-    "title_key": "题材轮动加剧国产算力逆势走强关注机器人ai漫剧修复强度",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB1V3MwVGxVbEVXTDFEaUZWMEZHcmV4dnQyVDcyV1JSNHFIZ3N4TWNSWEx1bTJpeWpfRHRmTDA5RW9kT0c4NzBZWQ?oc=5",
-    "topic": "short_drama",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-11-14T03:19:08.443621+00:00"
-  },
-  {
-    "title": "Anthropic称：Claude.AI和Claude API正在恢复 - 东方财富",
-    "title_key": "anthropic称claudeai和claudeapi正在恢复",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81RWpZSzFtOVpTNFN1cmt4SFhiQkNDMi02SDZXckJVVlZPSjloS3R0SzRIdWF5YU85TmdyYTkxaTFQQ1otLXFZVG0xSHBZRURKeXE3Skk3eV84cU1mMFZPcXlGNA?oc=5",
-    "topic": "foundation_models",
-    "score": 24,
-    "novelty_signature": "api",
-    "product_key": "claude-api",
-    "event_tags": [
-      "api"
-    ],
-    "pushed_at": "2026-11-14T03:19:08.443621+00:00"
-  },
-  {
-    "title": "GPT-6 Luna vs Claude Sonnet 5.5：20 倍价格，两大差距 - OrcaRouter",
-    "title_key": "gpt6lunavsclaudesonnet5520倍价格两大差距",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PQU10LU1aQWU0ZXFrWDlodHNqX05KMWp0WTVQbnAzQkpGRWcwSEY1R0ZEaTU4VmZrN3ZNN3FJSGdQMDFuUEgwd0laM1NZSFVDWVlrdjBiOFc5dkRLRy1XNHlWbnZUVEJKWHRQend3dFNJYkVSMWRZ?oc=5",
-    "topic": "foundation_models",
-    "score": 17,
-    "novelty_signature": "5.5|价格",
-    "product_key": "gpt-6-luna",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-11-14T03:19:08.443621+00:00"
-  },
-  {
     "title": "黄仁勋卸任英伟达CEO！OpenAI与Anthropic支持限制AI芯片出口中国，全球AI格局迎来重大变数！$NVDA - Moomoo",
     "title_key": "黄仁勋卸任英伟达ceoopenai与anthropic支持限制ai芯片出口中国全球ai格局迎来重大变数nvda",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObS00Vmp6dDNNTEZtWlcwbGFjOXlIcjVTX05OSHZpNWVpX0pLNXV6SEdqVVFDUkgtQXQyWFEtZ0YyaGFIMjAySGJYYjVReFE4Z0duMDV0OXMyUTktcF8yVlpoaF9oVzBZWnhNbHluUjhwSEVFQXpXRS1VaThiUmoyVi1aeFJTekxYWFNqT3BDWEtSZG9LbWt6RFQ4VVB1Zm5TMnlUQ2dSR3kxcWx5bzRv?oc=5",
@@ -774,5 +737,71 @@
       "api"
     ],
     "pushed_at": "2026-11-27T02:13:02.592798+00:00"
+  },
+  {
+    "title": "AI漫剧：沉溺游戏 更新至92集 - 新浪网",
+    "title_key": "ai漫剧沉溺游戏更新至92集",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HMmpOaUNhZTFRNnV5cmcwb0RldFZESS1hQ2VGeFNVel81M0ZsMDI0dzZuSlQ1SE5JNGZMY25IZS1hcldsSEJ5Sm9CV05lS3lEQkpQSmtLR2l0YUFweWM0VElwTQ?oc=5",
+    "topic": "short_drama",
+    "score": 17,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-11-29T01:19:22.479080+00:00"
+  },
+  {
+    "title": "gpt-image-2全解析：从API调用到提示词工程实战 - CSDN",
+    "title_key": "gptimage2全解析从api调用到提示词工程实战",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXNzJScEFjMXVkN25IMVJleVp3NF9PNmxDMktWWVg3eFo3RnVlR1ZVUlJKZ0xYcDN5SW1zVlZfdTltT29vTUJfelV0a0pjcm5ZTV9JSGM0ZmpYcERMVm13?oc=5",
+    "topic": "foundation_models",
+    "score": 21,
+    "novelty_signature": "api",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-11-29T01:19:22.479080+00:00"
+  },
+  {
+    "title": "gpt-image-2实战指南：API接入、Prompt优化与落地踩坑全解析 - CSDN",
+    "title_key": "gptimage2实战指南api接入prompt优化与落地踩坑全解析",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hS05TWVhoNFRBMWdBeWJ4QWdKdXMwRFpzMjlIOEg1d3JfRXQ0SWpwVGVIR3JDNVgyd0xScTF0VERQa2UxSXBIZWRqVEdRSjdGVWlVcEM0THdELXlqQWpv?oc=5",
+    "topic": "foundation_models",
+    "score": 21,
+    "novelty_signature": "api",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-11-29T01:19:22.479080+00:00"
+  },
+  {
+    "title": "法律纠纷升级！OpenAI反诉苹果(AAPL.US)窃取商业机密指控其阻挠人才流动及供应商合作_全球市场 - 证券之星",
+    "title_key": "法律纠纷升级openai反诉苹果aaplus窃取商业机密指控其阻挠人才流动及供应商合作全球市场",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2c0JwaXg0cno0VzMzOVFRRUxFZ3FyZlI5V2MzY0M3NTdhRnh2WHhTalVpM0trYVU4ZzBsZGZFSmcxWVc0S1h3M2dTY2tnLW1ZMjdHLXdkV0xiNFFna0tiRGh0OEw?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-11-29T01:19:22.479080+00:00"
+  },
+  {
+    "title": "OpenAI反击苹果！指控其窃取商业机密、威胁供应商，双方诉讼战升级 - 华尔街见闻",
+    "title_key": "openai反击苹果指控其窃取商业机密威胁供应商双方诉讼战升级",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IRDBVQlB0WjhGZVlPM3hPU0U2TlBvSldNQlRrTl8wckFFQzlhNDNJeGJtV2UwbFloX0M3eVlZTkViWTVtMXhQNXk3OExVaXVJS2ZV?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-11-29T01:19:22.479080+00:00"
+  },
+  {
+    "title": "gpt-image-2模型深度测评：从API接入到Prompt工程的完整指南 - CSDN",
+    "title_key": "gptimage2模型深度测评从api接入到prompt工程的完整指南",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjYmtYNjFGd2lOXzZwbG0ySzliU1JZazRDYkxQMmRSTEhiRnhrTG9LZ3FPLWxKODFJdWdHM3Y2OXZuekhDdGZENkxsclVreU9yREVrNTg0eUpSclhjMUhJ?oc=5",
+    "topic": "foundation_models",
+    "score": 18,
+    "novelty_signature": "api",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-11-29T01:19:22.479080+00:00"
   }
 ]
