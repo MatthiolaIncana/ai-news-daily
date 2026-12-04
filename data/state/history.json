@@ -1,191 +1,5 @@
 [
   {
-    "title": "火山引擎正式开放 Seedance 2.5 4K 模型 API ｜#AI资讯# #火山引擎# #视频生成# - Sohu",
-    "title_key": "火山引擎正式开放seedance254k模型apiai资讯火山引擎视频生成",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGE5bkZNRzZkcVBPV0dxY1NfZ29PY2I3LTNjaGNDbzBfc0FKNDhMMXlBbTFLTC1kejkzM1lRbGd0WjlKc0xfbXZqeXdva3FMaGRIOFZ1TU5Ga3dEdFc3T1I3NmhRbE85TDVwZXRQM1VSOW1BX2NULWM2YUZOYWx4UkR3bEh3STc2ZmVRbw?oc=5",
-    "topic": "seedance_video",
-    "score": 26,
-    "novelty_signature": "2.5|api",
-    "product_key": "seedance-2.5",
-    "event_tags": [
-      "api",
-      "availability"
-    ],
-    "pushed_at": "2026-11-17T04:30:26.612857+00:00"
-  },
-  {
-    "title": "红果AI漫剧11月热播榜TOP10更新，《持械入宋》排名变化幅度大，新剧层出不穷迭代快 - 凤凰网",
-    "title_key": "红果ai漫剧11月热播榜top10更新持械入宋排名变化幅度大新剧层出不穷迭代快",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uc0VRQnZJRzNKWmIycnlCYkJiek9Edkd4MWdUc2xLSWU2SzJjOU5zTnpXdkRkcUQ3WGt5TWoyOHJhZGJwckVJRDBnMA?oc=5",
-    "topic": "short_drama",
-    "score": 17,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-11-17T04:30:26.612857+00:00"
-  },
-  {
-    "title": "OpenAI新增用于检测人工智能生成的儿童性虐待材料的工具 - Mezha.net",
-    "title_key": "openai新增用于检测人工智能生成的儿童性虐待材料的工具",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0duWnpLODl4N0NMSTNDbTduOWV0WTNTUDVNZ25uRVdnTlNxUmV2bnBJaktRUUg4RkJXVFFQc3ppN2pPcWNxcUpRSFliVHVza2s4eTEwN3hLTjgzeVloQW0zUlFwTXVZOEROTHZjN0J0Y2pKYmo1TFhnN1NPRUVJNkF3c0NzMDN2aFJ1ZVRGRjUzUQ?oc=5",
-    "topic": "foundation_models",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "capability"
-    ],
-    "pushed_at": "2026-11-17T04:30:26.612857+00:00"
-  },
-  {
-    "title": "微软MAI Image 2.7登场，用1/5价格击败GPT Image 2.6登顶 - 凤凰网科技",
-    "title_key": "微软maiimage27登场用15价格击败gptimage26登顶",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wcUY2RkM1SW9uWTJ5QW5JVWp1TVFJTXFfaC0wT3Q5cjlNdkZWRHNuc0ZfeTNDQzhUT3dKZ2xYaUszQlFMTFFwWmMwdzY?oc=5",
-    "topic": "image_generation",
-    "score": 19,
-    "novelty_signature": "价格",
-    "product_key": "",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-11-18T04:25:37.578961+00:00"
-  },
-  {
-    "title": "OpenAI推出GPT-6.2 Astra与Sol两款模型 Astra API价格下调20% - 新浪财经_金融信息服务商",
-    "title_key": "openai推出gpt62astra与sol两款模型astraapi价格下调20",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbEgxLUZ3TVpsc2ROZDVzOWM3V0gtZ2tYV1ViYWhvRUZXUDlIYzN3M2NETmEzNUtidEJOX0lnRkRTcFc2NFJOYTJwTjYxVWlCUjl6a0RMdm5CT3VFUk52OUhHSkF2Q180NkJ2ZkRyOEtKeFUwRVZqSzh6MWtnZmFiUUMxbGFMUkZyZ2pweTNtR0twYzRKenZwbDJva3g?oc=5",
-    "topic": "foundation_models",
-    "score": 31,
-    "novelty_signature": "6.2|api|价格",
-    "product_key": "gpt-6.2-astra",
-    "event_tags": [
-      "api",
-      "commercial",
-      "release"
-    ],
-    "pushed_at": "2026-11-18T04:25:37.578961+00:00"
-  },
-  {
-    "title": "OpenAI发布GPT-6.2系列：Astra与Sol上线，基准超Fable 5.2且成本仅5% - 凤凰网",
-    "title_key": "openai发布gpt62系列astra与sol上线基准超fable52且成本仅5",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRTBxR0xMS251Ym9PNC1EX3BKNkhlVzBsZnVXczhhSWhXLVQwcHdfdFZvYTFQcjM2WmxnX0tyV01DblBhU21FbU5oV2drd0Fid2c?oc=5",
-    "topic": "foundation_models",
-    "score": 25,
-    "novelty_signature": "",
-    "product_key": "gpt-6.2",
-    "event_tags": [
-      "availability",
-      "commercial",
-      "release"
-    ],
-    "pushed_at": "2026-11-18T04:25:37.578961+00:00"
-  },
-  {
-    "title": "微软(MSFT.US)Ignite大会发布六款专用AI模型：以低成本挑战OpenAI与Anthropic 提供者智通财经 - 英为财情 Investing.com",
-    "title_key": "微软msftusignite大会发布六款专用ai模型以低成本挑战openai与anthropic提供者智通财经",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yLWYwNmtqRHRhQmhGeUp0SlUtY1JvWWtqSHloSkVsOVp5QkswLTdnZGxRSUd6cHZvUUJZeXQyZklUWGZ6NWJ2SVZEMXlrcFFLRlhwbW40dVpReXdzak1FU25YMThEdWZNQTVhRFVhLUk?oc=5",
-    "topic": "foundation_models",
-    "score": 20,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "commercial",
-      "release"
-    ],
-    "pushed_at": "2026-11-18T04:25:37.578961+00:00"
-  },
-  {
-    "title": "OpenAI 上线 Business Hub：AI 搜索迈入官方后台时代，软文街补齐GEO 归因诊断能力_行业新闻 - 证券之星",
-    "title_key": "openai上线businesshubai搜索迈入官方后台时代软文街补齐geo归因诊断能力行业新闻",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UjBTNHhRT2JaNWhudzhpUEpicllJcUpwOERZWWs2ZmJUSk1ubDB4NDFsSUt6cHdrREwwWmp1dUE5OGVnOUV3WWJxc3AtX2F0TjlOaW5tU3Z6VjZGR0k5N2xMZTM?oc=5",
-    "topic": "foundation_models",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "availability",
-      "capability"
-    ],
-    "pushed_at": "2026-11-18T04:25:37.578961+00:00"
-  },
-  {
-    "title": "可灵AI发布Kling Image 4.0：支持原生8K与单图2000字 - Sohu",
-    "title_key": "可灵ai发布klingimage40支持原生8k与单图2000字",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjJKTXdXZldiSWtNYVUwM1RLSWpRVHFTWjcyVmtET2w3dVFubTZ3WVVYTnlkRllwS0FCS3RSYlExSmZzOHRzU25oV2NEbDdQQjJKck1yY1dqQUhpV3hvZkFwVmtCZjdSSXBYVW56NmU0UUpEbkx4ejBLNkpBVGVlYU9zMFlydExGWnNVZQ?oc=5",
-    "topic": "seedance_video",
-    "score": 22,
-    "novelty_signature": "4.0",
-    "product_key": "kling",
-    "event_tags": [
-      "capability",
-      "release"
-    ],
-    "pushed_at": "2026-11-19T03:31:05.171356+00:00"
-  },
-  {
-    "title": "OpenAI自曝模型突破网络限制，最强AI停训11天并升级安全防护 - 凤凰网",
-    "title_key": "openai自曝模型突破网络限制最强ai停训11天并升级安全防护",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTXo5ZjV6VHA1RnJlM1JLU1MtcFp3LWJVQ3RValJXZkxCMFJENWRRRkVUN0F5QnpQZjNINzBsUnBlUXh2dGRXR3VURkJEY2hWWmc?oc=5",
-    "topic": "foundation_models",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-11-19T03:31:05.171356+00:00"
-  },
-  {
-    "title": "OpenAI用AI造芯收益提升14%！5个月完成人工1年工作量 Astra领跑AI芯片设计 - 36Kr",
-    "title_key": "openai用ai造芯收益提升145个月完成人工1年工作量astra领跑ai芯片设计",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oTEhfd25IaC1oV255TzFhQVhPcEF3T1FUN2FYSUY5Q3BxUl9veURkTm5uMllnQjh6MkROSkViWEpVNGlOWVVtc3NWOXkwejZ2RWxB?oc=5",
-    "topic": "foundation_models",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-11-19T03:31:05.171356+00:00"
-  },
-  {
-    "title": "Genie 4 对比 Google Veo 3.1：是\"场所\"还是\"片段\"，价格几何 - OrcaRouter",
-    "title_key": "genie4对比googleveo31是场所还是片段价格几何",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yZmlIS3VrVkVweEZyd05zVHVzOHRaaHAxWnJmYzNJVEpEa2pBZEJrTmUzd0hHUEcyZnRSLUdpU3IwbXJOZjZiMHBCQy1Jb19IUHVPWFNoZWxwSUdBUjEteXdtSXN5MXI0WHJET01xbw?oc=5",
-    "topic": "seedance_video",
-    "score": 22,
-    "novelty_signature": "3.1|价格",
-    "product_key": "veo-3.1",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-11-20T03:19:41.578231+00:00"
-  },
-  {
-    "title": "OpenAI开放GPT-Live-1.1 API：支持实时双向对话，智能体可边聊天边处理复杂任务 - 凤凰网科技",
-    "title_key": "openai开放gptlive11api支持实时双向对话智能体可边聊天边处理复杂任务",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxVkJCSXlBeXFicTF3VFdhMFdfU2l2eHR6eXJwUXVYZmpQZkdBWWQ1d1d1ZWdpOVJ0WDUyeDNYcjlmaVU1am9yVWxCZGQ?oc=5",
-    "topic": "foundation_models",
-    "score": 29,
-    "novelty_signature": "1.1|api",
-    "product_key": "",
-    "event_tags": [
-      "api",
-      "availability",
-      "capability"
-    ],
-    "pushed_at": "2026-11-20T03:19:41.578231+00:00"
-  },
-  {
-    "title": "GPT-Live-1.1语音模型向开发者开放：可边聊天边处理复杂任务 - 凤凰网",
-    "title_key": "gptlive11语音模型向开发者开放可边聊天边处理复杂任务",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSazFyMEloUTlSdm4yRGNaRTJNbHVMaE1BQTBtb1RfRUJoeS01NllkXzltT3o2eU9iR1I2V184OTJkQlpMWWFJemltaXlubUlub2c?oc=5",
-    "topic": "foundation_models",
-    "score": 17,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "availability"
-    ],
-    "pushed_at": "2026-11-20T03:19:41.578231+00:00"
-  },
-  {
     "title": "Merge pull request #33 from POPY0714/docs/nativelong-9b-v1.1",
     "title_key": "mergepullrequest33frompopy0714docsnativelong9bv11",
     "link": "https://github.com/bilibili/Index-Translate/commit/5bc437dffea3a7605604e70e6a459c44e6fea19f",
@@ -851,5 +665,70 @@
       "capability"
     ],
     "pushed_at": "2026-12-01T02:11:55.537544+00:00"
+  },
+  {
+    "title": "即梦上线订阅积分延期卡：单张延期1个月，12月1日新增团队积分延期 - Sohu",
+    "title_key": "即梦上线订阅积分延期卡单张延期1个月12月1日新增团队积分延期",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOby1NbEh0V2R1WEZzSXpmeGE4ZlE3a3RoMG00V0hFWE9TSk1uUy1mWmI0QzNiUHZpYjBEV2NLWG9KXzZNWHpYWXFaLXN1SDZLd3NsYzRCNi03c2NfSEhORnFUUFJZTTBBdjhhS1NNV2c3ZjFiN2xMMWpHbGVvRnRUVUtCSVpXR3ZM?oc=5",
+    "topic": "seedance_video",
+    "score": 20,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability",
+      "capability"
+    ],
+    "pushed_at": "2026-12-04T09:43:28.170663+00:00"
+  },
+  {
+    "title": "酷开11月刊:AI短剧生产工具落地,随心看付费双提升 - 流媒体网",
+    "title_key": "酷开11月刊ai短剧生产工具落地随心看付费双提升",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUdE1NZVY0cGswVFE3TmcwR2RKSTFpZ1lPY3hoVFFob0hnUXZlWVFCVzVXWnFTbkZBcjdOT2h4WFZiSkc3NWlfQXhuN3JieXJCREhwVmFTS3NUQ1ZHY1RDV2FCUWM0ZUM5c3c4?oc=5",
+    "topic": "short_drama",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-04T09:43:28.170663+00:00"
+  },
+  {
+    "title": "Black Forest Labs 发布 FLUX 3.1 Image，支持 4K 编辑 - Unite.AI",
+    "title_key": "blackforestlabs发布flux31image支持4k编辑",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUGdWNi0wQVU3eTFiQm5KQ19US25JSDJkWDY4TTdydXdoQ3Y2djVjMWZHa2lBVEthM3Rmc2VHaW4yTDVtbjNwUnd1NndONjgtTFo4dGc4SlMzUXhpc3M1ckNGUjZfNllIUmp5UUFGNWx3NEVhSnF4YzVhNFNCeGlJc2l3azROUklrREVWWTdR?oc=5",
+    "topic": "image_generation",
+    "score": 20,
+    "novelty_signature": "3.1",
+    "product_key": "flux-3.1",
+    "event_tags": [
+      "capability",
+      "release"
+    ],
+    "pushed_at": "2026-12-04T09:43:28.170663+00:00"
+  },
+  {
+    "title": "韩股剧烈反转，由涨转跌近5%，OpenAI营收不及目标，特朗普对黄仁勋的支持“有所松动” - Sohu",
+    "title_key": "韩股剧烈反转由涨转跌近5openai营收不及目标特朗普对黄仁勋的支持有所松动",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDJGSnk0ck5wNXpubFRNMXIycEsxOEdnbE5UQlV4OUp5S29ZREJsbEhMQ3VFQkpBZkNaSVh1ZzRXNlZqbVdYUVIyOEhIanhvZGMwR1B6Y3I5VHEtUTNmc3Q5MWN1WnZJaUg2YWJkSWxyR1Nqb2U4V2NRR0pSV1NKMkhKa0g4MDlrM2pycQ?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability"
+    ],
+    "pushed_at": "2026-12-04T09:43:28.170663+00:00"
+  },
+  {
+    "title": "LingX-Live-1 对比 GPT-Live-1：0.3 分，2.4 倍价格 - OrcaRouter",
+    "title_key": "lingxlive1对比gptlive103分24倍价格",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UeDZJOGhURzdQNmRLNlZkazVYX1gwQ1BHcFdhQWhWbHJMZHF1TjRWbVN2ZUNpVnJfanIyVGxzd2x2WFZqWjd2engyWlFhUndjQUpLYUNjMEhaYnpKclVXdnh0QWNpOF85aTJudVdRYko?oc=5",
+    "topic": "foundation_models",
+    "score": 16,
+    "novelty_signature": "0.3|2.4|价格",
+    "product_key": "",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-04T09:43:28.170663+00:00"
   }
 ]
