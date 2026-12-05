@@ -730,5 +730,42 @@
       "commercial"
     ],
     "pushed_at": "2026-12-04T09:43:28.170663+00:00"
+  },
+  {
+    "title": "星映AI短剧方案：智能 Agent+无限画布，双核重磅升级 - Sohu",
+    "title_key": "星映ai短剧方案智能agent无限画布双核重磅升级",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEQWkwbzQ4UEg1cHJkZUJMNmsyMDdaTkNvSFh5a3dreGVuNTVDSW5SRUtPbC1wYXFzMGFjRlhDVVdEakMzdFJ5TXprWDVzY1ctU1E?oc=5",
+    "topic": "short_drama",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-05T01:49:49.197958+00:00"
+  },
+  {
+    "title": "正看着忽然不动了，AI 短剧从无限更新到质量为王|红果短剧|AI 短剧_新浪新闻 - 新浪网",
+    "title_key": "正看着忽然不动了ai短剧从无限更新到质量为王红果短剧ai短剧新浪新闻",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQeVVKelMzSEZsaktBRDFpMURrOHNGQzlDVzJHT0tuLUxyVlExdTBvYUhMN0VjSWJsblNsZ0QtV1gwV1lrMF9HSDBDT1NGNks4MnhjS0RfNjBadDQtQnVfN2pjUQ?oc=5",
+    "topic": "short_drama",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "红果短剧",
+    "event_tags": [
+      "quality"
+    ],
+    "pushed_at": "2026-12-05T01:49:49.197958+00:00"
+  },
+  {
+    "title": "微软研究院背景团队开源Freehand：自报全胜Codex、Claude Code、Gemini CLI，平均高5.1 分、成本低49% - 智源社区",
+    "title_key": "微软研究院背景团队开源freehand自报全胜codexclaudecodegeminicli平均高51分成本低49",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05NDVWQllBMnFhQ2xzMjY3UDZVeTBUUGZxSEJmbWZ3cXpBR3B4a1c1akY4enFnbTQzQ2VwUFg3WlV2X2ZXUU1UTQ?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "claude-code",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-05T01:49:49.197958+00:00"
   }
 ]
