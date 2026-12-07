@@ -1,16 +1,5 @@
 [
   {
-    "title": "OpenAI披露用智能体工厂自动修复ChatGPT性能回归 - www.itsdw.cn",
-    "title_key": "openai披露用智能体工厂自动修复chatgpt性能回归",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uOFRxQ3NtcFF4dXJEWk04NEVaeEtlVmxFZE9QS3pGZm1xZGhua3pNbnpCVWU1RVVaZ0pFUkFUZlRVRURvUlc5Q1ZDZzI?oc=5",
-    "topic": "foundation_models",
-    "score": 23,
-    "novelty_signature": "",
-    "product_key": "chatgpt",
-    "event_tags": [],
-    "pushed_at": "2026-11-22T06:53:41.417057+00:00"
-  },
-  {
     "title": "微软AI负责人表态支持OpenAI提升人工智能透明度倡议 - Sohu",
     "title_key": "微软ai负责人表态支持openai提升人工智能透明度倡议",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnRVejVRR0c0VjNwY1hqazBJOUw3WEVVLWdZQ1dueHVRM0drcGFmeUNqZEJheDBwV3cwV05GWGFybjFRUTloUEN1Q29XZlA5UW9yblA1b3NXR0RCWVM0ZlhkMExiNjRJQ2d3RWFQRC1HV1psWFp0YzdhMnVOQnFCUHp2cDZxaTBUOU1NVFVB?oc=5",
@@ -713,5 +702,53 @@
     "product_key": "",
     "event_tags": [],
     "pushed_at": "2026-12-06T01:42:28.086566+00:00"
+  },
+  {
+    "title": "OpenAI和Anthropic加快升级加密系统明年上半年转换至后量子技术 - VanPeople",
+    "title_key": "openai和anthropic加快升级加密系统明年上半年转换至后量子技术",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44dnlhbWQyRnk1MWU3RktmOEVMaWRvdVh2UzNRWkstRU40dXEtb0ZaUEM5MkR6QUoxOFNsMzJoNFh4SnlKMFVILV9mR2hzM3BS?oc=5",
+    "topic": "foundation_models",
+    "score": 20,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-07T01:53:16.192444+00:00"
+  },
+  {
+    "title": "马斯克称Anthropic的创始人离开OpenAI是因为他们\"有充分理由不信任萨姆·奥尔特曼\"。微软支持OpenAI - TIKR.com",
+    "title_key": "马斯克称anthropic的创始人离开openai是因为他们有充分理由不信任萨姆奥尔特曼微软支持openai",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFZUeW9IRi1POWExWWc5TW8yMm4wX3RaWUlycnFveV9acjNJNE12Tmx3NHJjTk5uM2pid3NGWjZjVEhTc2paNXNxOVRqdnpBbjJBeDZBYTdIVUhQLTVyUFBKMV94UWdmVTZKYUtjTk1YaFpSekhkakswTjY2NmxFQ2RYbVk3QVQwNVg1X0s2T2lxMjZuM05wMngxM0hsX0xISnZFS2toN3l3N0E1QVdLYlB6WTRGTUcwcXFBRFA2NnR1Y3cyUGxPTnBPXzlNcXBUMk9lWjhDVk4yeTlBMkE?oc=5",
+    "topic": "foundation_models",
+    "score": 20,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability"
+    ],
+    "pushed_at": "2026-12-07T01:53:16.192444+00:00"
+  },
+  {
+    "title": "OpenAI、Anthropic联合发声：确认发现部分互联网密码技术弱点，将提前升级密码技术 - 新浪网",
+    "title_key": "openaianthropic联合发声确认发现部分互联网密码技术弱点将提前升级密码技术",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RSG5wcmNKRlpoOVl4RzJqR1lhOEl2S0szUGIwNmNFUUFlMzktOUtyc0VZTzF3T0dhWXBJbnd2QzJfVkxjazZ4Sk84S3kwNk1aVzJiQTl4bFljNkcxX3hLWG52anQ4V3J4NVVadUJ2Sks3QQ?oc=5",
+    "topic": "foundation_models",
+    "score": 20,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-07T01:53:16.192444+00:00"
+  },
+  {
+    "title": "GPT-6.2 Cyber 对比 OrcaCyber Flash 1.0：价格对决静音 - OrcaRouter",
+    "title_key": "gpt62cyber对比orcacyberflash10价格对决静音",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xV3I3Qkc1anJuejM0TnltUXlsSm0ycVFiTlVrSjlqTlVnelhjejNmVjZfa2Jyb1lheXBVYkVUbjZVSlVydkVMU2I1cklwcEphSzNTdE13andtR3JmdVVqM3hleDlMVVRrVHI5V1BPV3dyaG16czlYM0RjbWYzUQ?oc=5",
+    "topic": "foundation_models",
+    "score": 16,
+    "novelty_signature": "1.0|6.2|价格",
+    "product_key": "gpt-6.2",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-07T01:53:16.192444+00:00"
   }
 ]
