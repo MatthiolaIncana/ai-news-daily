@@ -1,146 +1,5 @@
 [
   {
-    "title": "【券商聚焦】长江证券维持快手-W买入评级 指可灵AI全面升级-证券之星 - 证券之星",
-    "title_key": "券商聚焦长江证券维持快手w买入评级指可灵ai全面升级证券之星",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fdklLLVdoQTlLdmpOWFFkVkFyMjlBZnhqaXh4VjN2bTI2eVFDeVpvZHY0UENVRC1HVE1oUExJYjF5UUhiR1ZRRjJIS1NiSFF2bWZOSGF1MWl2eXlfOUE?oc=5",
-    "topic": "seedance_video",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-11-24T10:58:21.463904+00:00"
-  },
-  {
-    "title": "v6.3",
-    "title_key": "v63",
-    "link": "https://github.com/snakers4/silero-vad/releases/tag/v6.3",
-    "topic": "subtitle_audio",
-    "score": 33,
-    "novelty_signature": "0.01|api|new model|v6.2|v6.3",
-    "product_key": "silero-vad",
-    "event_tags": [
-      "api",
-      "performance",
-      "quality"
-    ],
-    "pushed_at": "2026-11-24T10:58:21.463904+00:00"
-  },
-  {
-    "title": "微盟星创-WIMO AI创作能力赋能短剧，果麦智娱爆款AI短剧上线48小时热度破4200万 - Sohu",
-    "title_key": "微盟星创wimoai创作能力赋能短剧果麦智娱爆款ai短剧上线48小时热度破4200万",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOS0zWHNVckF3Z0tjZzB5a2RyNnd2U3NXS3pOOHUwMjFDbFhOSmRjeGxqR2hMX0JjYjZFRV9PdGZXQy1laFQ1N0R4WXRnWjQ0eDB6ZXhadTMxeFlaUk1KLXIyMnRmN1pmUFkwU21vekNJdVIxdFI1aUczZWduUENkWlRlZS01bDd6?oc=5",
-    "topic": "short_drama",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "availability",
-      "capability"
-    ],
-    "pushed_at": "2026-11-24T10:58:21.463904+00:00"
-  },
-  {
-    "title": "FIBO 2.0 对比 GPT Image 2.6：Elo 相差 125 分，价格是 6.6 倍 - OrcaRouter",
-    "title_key": "fibo20对比gptimage26elo相差125分价格是66倍",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBObTZNdGFkSTJnVmcyRzF6RTNnd0kzaW5IQzdKRzlxZUFoaXhIOHBYZmctQnJtam9nR19nNllvOTFneFEzUGs2Vjc4YTZmM0RWMXFacUM5cTVaUTdsQnpfanhIWnFEd3psU3VNYlJwWQ?oc=5",
-    "topic": "image_generation",
-    "score": 16,
-    "novelty_signature": "2.0|2.6|6.6|价格",
-    "product_key": "",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-11-24T10:58:21.463904+00:00"
-  },
-  {
-    "title": "ChatGPT又升级了！GPT-6.2 Sol上线：能看清停车标志、主动提醒商品降价 - 驱动之家",
-    "title_key": "chatgpt又升级了gpt62sol上线能看清停车标志主动提醒商品降价",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKU0wtak9vQlJVS2NBRVJtXzAwaTZzTDdDd3Z3ZlRGcC1lekdWdDZ4NXQ4OUsxRk9KTGJRMWZibmxLQVJ2a0NCY2I3NWVTMGxIN1VPZHZheG4?oc=5",
-    "topic": "foundation_models",
-    "score": 24,
-    "novelty_signature": "6.2",
-    "product_key": "gpt-6.2-sol",
-    "event_tags": [
-      "availability",
-      "commercial"
-    ],
-    "pushed_at": "2026-11-24T10:58:21.463904+00:00"
-  },
-  {
-    "title": "Anthropic 在 Claude Code 新增实验性Code Mode：模型写JavaScript 编排工具调用，社区实测大任务省37% token 但不更快 - 智源社区",
-    "title_key": "anthropic在claudecode新增实验性codemode模型写javascript编排工具调用社区实测大任务省37token但不更快",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LNUc0Wmd0MmJwMGF5Rk5aT0lqSVhvQkhJZi12RndHNDJIYWdoVFNnTzVjQXRUVzktaG1rZVpzdW8yNkRIamtEbg?oc=5",
-    "topic": "foundation_models",
-    "score": 22,
-    "novelty_signature": "",
-    "product_key": "claude-code",
-    "event_tags": [
-      "capability"
-    ],
-    "pushed_at": "2026-11-24T10:58:21.463904+00:00"
-  },
-  {
-    "title": "告别“重启才能修复”：OpenAI 携手思科开源 Shirudo，给 Linux 装上临时盾牌 - 新浪财经",
-    "title_key": "告别重启才能修复openai携手思科开源shirudo给linux装上临时盾牌",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tRWh4VmJkZDJZekRSY2NsX0UxSklya0pLMTJZakFxa1hkTU02LURuRjN5WGpXWDRRUG51VWdMaHMtZzBrM0t6WUJsTE5kMHoybmNWOW1fdGVFRUlOUE5qencyaWhfRndPQldnUGljaFdmYTcxanFMVUxPR1ctQjg?oc=5",
-    "topic": "foundation_models",
-    "score": 21,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-11-24T10:58:21.463904+00:00"
-  },
-  {
-    "title": "5个值得本地部署的开源AI项目：GitHub热门推荐 - CSDN",
-    "title_key": "5个值得本地部署的开源ai项目github热门推荐",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KSmJWUkJkdTNxaHBtc3poRnNia1dxNHp6WGRraXpuTVdodG5VVWllbjY5cnU0QXg2Rl9HY181OHljdUtJdldNbXdSS0M5c3JOdUpzdm0zTGFTN2JRaExV?oc=5",
-    "topic": "github_tools",
-    "score": 13,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-11-24T10:58:21.463904+00:00"
-  },
-  {
-    "title": "多空辩论更新：中视传媒AI短剧落地但无回购，扭亏路径与估值支撑分歧 - 证券之星",
-    "title_key": "多空辩论更新中视传媒ai短剧落地但无回购扭亏路径与估值支撑分歧",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85a3hyQ1dWX3ZwNGl6ZWltRDZ3ZXozXzhYcmpOc0NNQnY5MDZ5VHV3V0xIX1lzTkJrTHppZ01weXJBbngtYUhnalhzMnROZm96cl9MbC1KLUhnOGp3MDdVNUpB?oc=5",
-    "topic": "short_drama",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-11-25T04:16:36.712908+00:00"
-  },
-  {
-    "title": "OpenAI与思科推出Shirudo：支持热修复的开源安全工具 - Sohu",
-    "title_key": "openai与思科推出shirudo支持热修复的开源安全工具",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFVpR1ZMSWVIOGxfN2NwWnZ0WU0yTVJHcGRRSmFYQWJqcGY0T1UtZFpyQjhYcjcxeDZlSS1aODNQVTNYYm91TnNsMmxwQjQ0YVRBNnpYRmsyWHFPZ1NtYy1PNVZXUWxNM0dhR3FLRTg0bkVZcU0tU3hSQ1BvRTkyYzBiRDhMdl9FbVljdw?oc=5",
-    "topic": "foundation_models",
-    "score": 23,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "capability",
-      "release"
-    ],
-    "pushed_at": "2026-11-25T04:16:36.712908+00:00"
-  },
-  {
-    "title": "AI内部模型能力过强引发安全担忧，OpenAI和Anthropic员工质疑是否应继续发布前沿模型 - 东方财富",
-    "title_key": "ai内部模型能力过强引发安全担忧openai和anthropic员工质疑是否应继续发布前沿模型",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1WnBEOWItaVRzbjlwdzQ1cjhlampKbkZKZ0VQQnVRMzB4aFBOeEdfUXFYVXE4V011TjVFdWplaXI3eHo4ZWQydVRCWlBDWFlyd0xtdDNRUlZRTmdzaEctbmIxUQ?oc=5",
-    "topic": "foundation_models",
-    "score": 20,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "capability",
-      "release"
-    ],
-    "pushed_at": "2026-11-25T04:16:36.712908+00:00"
-  },
-  {
     "title": "竞技榜第一，价格只有 Seedance 的 1/10，MAGI-2 发布：视频赛道迎来「DS 4.1 时刻」 - 智源社区",
     "title_key": "竞技榜第一价格只有seedance的110magi2发布视频赛道迎来ds41时刻",
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81cnhMSUliYXdxY0pqeUdhYWxpQnVrWHlzaUV1SGZPX0p6MFdQMUJnOFRkb1dJVFVoWUx5MGstT1pIVHJmMVQzTg?oc=5",
@@ -684,5 +543,30 @@
     "product_key": "",
     "event_tags": [],
     "pushed_at": "2026-12-08T02:03:44.623460+00:00"
+  },
+  {
+    "title": "Midjourney发布V9图像模型：支持边输入边出图，新增“思考模式” - 凤凰网科技",
+    "title_key": "midjourney发布v9图像模型支持边输入边出图新增思考模式",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uaDR3T0xsdVJDcU1wM3A5bFktZXRGcDJkQllaYWVXOTdWMkZBN2N4Sm9leDd4bEVKTl81S3N5Y1k0dHdzVUJqVVp0SW0?oc=5",
+    "topic": "image_generation",
+    "score": 23,
+    "novelty_signature": "",
+    "product_key": "midjourney",
+    "event_tags": [
+      "capability",
+      "release"
+    ],
+    "pushed_at": "2026-12-10T03:07:39.375736+00:00"
+  },
+  {
+    "title": "OpenAI升级ChatGPT安全干预：自动警告、终止对话、限制账户访问_滚动新闻_财经 - 证券之星",
+    "title_key": "openai升级chatgpt安全干预自动警告终止对话限制账户访问滚动新闻财经",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02TGZkQ0QzbzlXeWVZb2hNTTlFTnFTazMtbVdvbGM3YnhTb3lyRkswZGpjQkRpSS1XR0NOenU4b1RVaUlrVy04VzBZUWRZNlJUWEtZMm9JalpiM2R2cE9iWQ?oc=5",
+    "topic": "foundation_models",
+    "score": 23,
+    "novelty_signature": "",
+    "product_key": "chatgpt",
+    "event_tags": [],
+    "pushed_at": "2026-12-10T03:07:39.375736+00:00"
   }
 ]
