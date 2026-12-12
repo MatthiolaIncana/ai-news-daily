@@ -405,5 +405,57 @@
     "product_key": "gpt-6-luna",
     "event_tags": [],
     "pushed_at": "2026-12-11T09:44:14.904056+00:00"
+  },
+  {
+    "title": "Agnes Video 3.0 Preview 对比 Seedance 2.5：价格高出 7 倍 - OrcaRouter",
+    "title_key": "agnesvideo30preview对比seedance25价格高出7倍",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2x0OXB5UHRPWGJoWTlTWnJOSExoRXdqSmdXMWtYYVRhOFh5NldacXpsaHV4OGZQeGxEQmNQU1g1RE5idEpUSDlTTzFyTUpObFcwSFB1NUZJc05kNFktVkFPMVR0WVdRN2VxVUFyemJYV2I0d0tScjgwRVFxUng4SkJn?oc=5",
+    "topic": "seedance_video",
+    "score": 14,
+    "novelty_signature": "2.5|3.0|价格",
+    "product_key": "seedance-2.5",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-12T03:24:43.037971+00:00"
+  },
+  {
+    "title": "OpenAI发布GPT-6.3 Astra，支持持久模式长达24小时 提供者 Investing.com - 英为财情 Investing.com",
+    "title_key": "openai发布gpt63astra支持持久模式长达24小时提供者investingcom",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OdWJYX0RKcWJKWVdjUmJpZHQ1UElVSDZqaHBCLXgwa2M2SHRhSkFFTS15a2NwT1c0YVdRNVRqS1h6NldXbGpockRjM3pHTk1BOFZ2LVFlODk3MEtMY2o2RHNVS3RkMWJMMkczX2lYMkw?oc=5",
+    "topic": "foundation_models",
+    "score": 25,
+    "novelty_signature": "6.3",
+    "product_key": "gpt-6.3-astra",
+    "event_tags": [
+      "capability",
+      "release"
+    ],
+    "pushed_at": "2026-12-12T03:24:43.037971+00:00"
+  },
+  {
+    "title": "OpenAI发布旗舰模型GPT‑6.3 Astra，支持直接理解音视频和长时间执行任务 - Sohu",
+    "title_key": "openai发布旗舰模型gpt63astra支持直接理解音视频和长时间执行任务",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWYtSkZMTzhsbnhRdG1fM3J2QzBfYUdwdFhxbEJoSkZZODJfazlZVU5SelV3X1FwRHlab3AzV3NYVkI5WmVyano4UC1xb0trb0RwbGZyMnZMelpDZUYzLUtaaDRoWWhjdEhIMG5fZjJMV083UGE5dG04ZXJUU0ZpOHo5aTJmbHdZQmlZ?oc=5",
+    "topic": "foundation_models",
+    "score": 22,
+    "novelty_signature": "6.3",
+    "product_key": "",
+    "event_tags": [
+      "capability",
+      "release"
+    ],
+    "pushed_at": "2026-12-12T03:24:43.037971+00:00"
+  },
+  {
+    "title": "GPT-6 Cyber 发现 81 个 Firefox 漏洞：Mozilla 修复了什么 - OrcaRouter",
+    "title_key": "gpt6cyber发现81个firefox漏洞mozilla修复了什么",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ueVN1VUdmWEVDYXlOUWFOVjR0cUIxeUFoc0Z1bk1VUldiajRScksteFFQeG9FQk5oUS1jbTlVakF2RHg0Tzd5RTUwN3JqVkNQa2ZseXRPODZjWEtPeWNfZm53QVd4MUszdTNEelRET1NVd3ljV2U4MElHbmY?oc=5",
+    "topic": "foundation_models",
+    "score": 17,
+    "novelty_signature": "",
+    "product_key": "gpt-6",
+    "event_tags": [],
+    "pushed_at": "2026-12-12T03:24:43.037971+00:00"
   }
 ]
