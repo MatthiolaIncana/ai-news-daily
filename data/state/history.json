@@ -522,5 +522,169 @@
     "product_key": "",
     "event_tags": [],
     "pushed_at": "2026-12-16T06:34:47.183104+00:00"
+  },
+  {
+    "title": "同行都在降价，字节高管：便宜没好货，用户只为价值买单|Seedance 2.6|字节跳动|火山引擎|谭待|价格战_新浪新闻 - 手机新浪网",
+    "title_key": "同行都在降价字节高管便宜没好货用户只为价值买单seedance26字节跳动火山引擎谭待价格战新浪新闻",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpaVZDaElMRnduWnJUa0xHZERTNWdUTzVsZ3lrengxXzN0MmVmdVBSajRRRVNNWE92M09NZGFHZTVsZW5Vdi00VDFqQVlsYXNnY2VFYlc3dlljZmRQdzRCbkZhYw?oc=5",
+    "topic": "seedance_video",
+    "score": 22,
+    "novelty_signature": "2.6|价格",
+    "product_key": "seedance-2.6",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "火山引擎总裁谭待：Seedance 3.0预计春节前后发，视频模型不存在价格战 - 智东西",
+    "title_key": "火山引擎总裁谭待seedance30预计春节前后发视频模型不存在价格战",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XSWdrbnJJZHpNYUNCQ1loVEN5MmZFSzVZUWhmbURRNkxiemdYb0FVZWY5WEtlOWVGRk9tY1JCQWxpNWVZMkNreA?oc=5",
+    "topic": "seedance_video",
+    "score": 20,
+    "novelty_signature": "价格",
+    "product_key": "seedance-3.0",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "火山引擎称算力比较紧张 视频模型价格战不会影响Seedance - 财新",
+    "title_key": "火山引擎称算力比较紧张视频模型价格战不会影响seedance",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91c3Rqc3I3M2x2NS1kekZNZVpSZ3EzRTBZTjctR1NTOHpUOHVJa0FTOHFkWHhwZUJfeXlfWlJ6QVBieUpmaWd2UzZVZTZxeDNOME80WXlSSXpGN3FoVVdVdUVhWlU?oc=5",
+    "topic": "seedance_video",
+    "score": 20,
+    "novelty_signature": "价格",
+    "product_key": "seedance",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "Merge pull request #43 from yousizaitianqiong/fix/video-dub-audio-input",
+    "title_key": "mergepullrequest43fromyousizaitianqiongfixvideodubaudioinput",
+    "link": "https://github.com/bilibili/Index-Translate/commit/4802ca0220d567c292739658002e203eb290229f",
+    "topic": "translation_localization",
+    "score": 21,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "Merge pull request #44 from bilibili/fix/qwen3-audio-5-6-boundaries",
+    "title_key": "mergepullrequest44frombilibilifixqwen3audio56boundaries",
+    "link": "https://github.com/bilibili/Index-Translate/commit/b1803de75e452e4d0a7a2a6dc78254679588970e",
+    "topic": "translation_localization",
+    "score": 20,
+    "novelty_signature": "5.6.0",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "fix(inference): add optional Qwen3-Omni audio attention patch for Tra…",
+    "title_key": "fixinferenceaddoptionalqwen3omniaudioattentionpatchfortra",
+    "link": "https://github.com/bilibili/Index-Translate/commit/74c68bcbb400e44faf8c54c3e6b723aee48b1c0d",
+    "topic": "translation_localization",
+    "score": 19,
+    "novelty_signature": "5.6.0",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "fix(video-dub): preserve dubbed audio for audio-only inputs",
+    "title_key": "fixvideodubpreservedubbedaudioforaudioonlyinputs",
+    "link": "https://github.com/bilibili/Index-Translate/commit/52d81768aed24cbb26af9b1964fb7bdd17b2333d",
+    "topic": "translation_localization",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "P-Image-2 对比 GPT Image 2.6：价格下限 vs AA 领先者 - OrcaRouter",
+    "title_key": "pimage2对比gptimage26价格下限vsaa领先者",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWLTREb1lEMlhjaUV2eTF5Qk80czdXMGo3SzZCX3otUHF1NFVpd1d6NnJTWm4yeVJRcEQwTkp3MkYxSzVpeGItTHdQM3NqR1Z1YXlKa1dFQTFaMVhoLU40ZUJ4R1pPU09jcnBXeENvQnQ?oc=5",
+    "topic": "image_generation",
+    "score": 13,
+    "novelty_signature": "2.6|价格",
+    "product_key": "",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "谷歌Gemini电脑操控免费开放，OpenAI Skydive的100美元订阅还撑得住吗 - 凤凰网科技",
+    "title_key": "谷歌gemini电脑操控免费开放openaiskydive的100美元订阅还撑得住吗",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2UE84UmpFSG44ZDBQZUdKMFVPTk1hdmEzV1l5eFRFYlF3amlYbXNRdWlhcTN4MXNJbXZVWmhOSWQtS0ZmSmgzOEZGdkQ?oc=5",
+    "topic": "foundation_models",
+    "score": 21,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "让Agent操控物理设备，Anthropic和Arm一起造了个通用“接口” - 36氪",
+    "title_key": "让agent操控物理设备anthropic和arm一起造了个通用接口",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wcVUxQ1hNTEdydk9aN2ZLVWd1Vl9TMENLaGpqamp2elRRVlh3YTdsanVYMzVSdUh2VHY5M2s4TWVrOV9COE1QZEY2NnJlQQ?oc=5",
+    "topic": "foundation_models",
+    "score": 21,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "api"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "OpenAI发布语音操控电脑工具Skydive，隐私与成本担忧待解 - 凤凰网科技",
+    "title_key": "openai发布语音操控电脑工具skydive隐私与成本担忧待解",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tcFN5SE1mc0dkb2J2Z0RxY2FuVVJ6YmNYb2tRNWk3N2ZPRFhqVENySTJPYWlZaThBMHpzZlp6eS1yRGlobk1fdTBFcVc?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "commercial",
+      "release"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "Gemini Titanium 对比 GPT-6 Cyber：Token 价格仅为三分之一 - OrcaRouter",
+    "title_key": "geminititanium对比gpt6cybertoken价格仅为三分之一",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQ2NDcDRGel9fb0NwTlRuOUZPUGdHMVQ5czZ6ZEwxd29aN1VuWGZ0UHJRUjhWWUNZR0E2dDhhNHNnbTBBMVlpRnB0bW8yblc0RW80dHo3RlBQMktBdFVrYjFydzFmcF80T1UwVHdSMnBSRzRDdHc?oc=5",
+    "topic": "foundation_models",
+    "score": 17,
+    "novelty_signature": "价格",
+    "product_key": "gpt-6",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "Gemini Titanium 对比 GPT-6.2 Sol：3 倍价格，3.9 分 - OrcaRouter",
+    "title_key": "geminititanium对比gpt62sol3倍价格39分",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1COFM3WG40N2hIQ0F0MXRsQWJ1VllDNWo3bkFWU3BNMFBuX3BaZGphZm0tVWE5cFFUUmJKNUpESERCNy1na0tJTy1iU0kwSTUzOWRWeXZzV3VWN19qa1pabENjX0NKN0JXV19LZ3d3ZzV3UVpldHc?oc=5",
+    "topic": "foundation_models",
+    "score": 17,
+    "novelty_signature": "3.9|6.2|价格",
+    "product_key": "gpt-6.2-sol",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
   }
 ]
