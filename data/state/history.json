@@ -686,5 +686,18 @@
       "commercial"
     ],
     "pushed_at": "2026-12-17T05:55:52.923234+00:00"
+  },
+  {
+    "title": "NemoChonk 对比 GPT-6.3 Astra：开放权重，便宜 76 倍 - OrcaRouter",
+    "title_key": "nemochonk对比gpt63astra开放权重便宜76倍",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10OHk3ZmVkVUdtQnAyNkV3Z3NIWHhFQzIxMzFEd0JSaVR3c2ZEOFpLdzd5Mm1ULXZQTDNoazhwTzJheWMzMm9Lc3MwSEk0WnFhSVlEcllrVDZXbndjanZuQTBuMG50aW92VzlJZUhoaUg?oc=5",
+    "topic": "foundation_models",
+    "score": 16,
+    "novelty_signature": "6.3",
+    "product_key": "gpt-6.3-astra",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-18T02:21:52.551270+00:00"
   }
 ]
