@@ -597,5 +597,54 @@
       "availability"
     ],
     "pushed_at": "2026-12-18T02:21:52.551270+00:00"
+  },
+  {
+    "title": "字节Seedance 2.6开放API：取消480p与样片模式，Flash版大降近四成贴齐阿里 - BlockBeats",
+    "title_key": "字节seedance26开放api取消480p与样片模式flash版大降近四成贴齐阿里",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TYUk1WkNWTTQxWHNhX0xtTXJ1R1FyUmdJQ0NyOWpSb1V6dHdRVXVFVDBfcmFWMHBCRkdoSUNPM0pJSm9sNGNRTUhxSFBfZGlyTUZsWjRn?oc=5",
+    "topic": "seedance_video",
+    "score": 24,
+    "novelty_signature": "api",
+    "product_key": "seedance-2.6",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-20T01:00:17.170354+00:00"
+  },
+  {
+    "title": "韩腐AI漫剧《THE ORBIT》：航空题材更新1集 - 微博",
+    "title_key": "韩腐ai漫剧theorbit航空题材更新1集",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FU28ybGhPSXQxNnJrbk1POW01WnZuZ1pETHI2YjZwQTVCdW82QmVRbDMyN2FBajE3VTlQbHh6M1M3UUNvWWVUUnJnWjItS09EUjJXQW5pQXNRcHFmUkRYSkhxbVNKMzFw?oc=5",
+    "topic": "short_drama",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-20T01:00:17.170354+00:00"
+  },
+  {
+    "title": "OpenAI用AI为Kimi和DeepSeek提速 解码性能最高提升116% - cnBeta.COM",
+    "title_key": "openai用ai为kimi和deepseek提速解码性能最高提升116",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QV1hYbURrckRZZ2VLeHBCT1hzTmQxRnBwSkhNTU5TQVlaZ0dJalBaMkdxeUdqcUVXMHZwdjJCcm5QR2s5Mi1zRDRqQlpHZmxCdkgzTXBLa2FkQnJRcUlZSw?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-20T01:00:17.170354+00:00"
+  },
+  {
+    "title": "GitHub MCP 新增代码质量问题发现功能 - remio",
+    "title_key": "githubmcp新增代码质量问题发现功能",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUjRQeUUtOFl4Ym5aNXZCTzZWeGI0U200NDdPdldkMlN6VTBucEZDM1dGd0NLWDVFdlE0NjM1U3BwS2hMNXlWMGFCai1xcFN0VzJwR3RTRjRwY2Fjdzd2TUpRN0VmYVkyRnZDejdfeXBZTmcybVp5c1ZGNXdGUEFGYjRwX2xyYlE?oc=5",
+    "topic": "github_tools",
+    "score": 16,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability",
+      "quality"
+    ],
+    "pushed_at": "2026-12-20T01:00:17.170354+00:00"
   }
 ]
