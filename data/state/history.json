@@ -612,5 +612,72 @@
     "product_key": "",
     "event_tags": [],
     "pushed_at": "2026-12-21T02:10:14.513134+00:00"
+  },
+  {
+    "title": "字节跳动开放Seedance 2.6 API，取消480p及样片模式 - 动点科技",
+    "title_key": "字节跳动开放seedance26api取消480p及样片模式",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BeE5OR01aVldtdDhGTlJKWm9ES1Q4ZUNKckVkU2w2SjV2U0JCaUJkYnF2MU1LeVdoWl93SExwbjVRalp4Q0hRaWIwaGN1SGphc243R29LREtVTkZMaEpzeFJoNzlCWjRUcW5OVWZOdnJvZGlQ?oc=5",
+    "topic": "seedance_video",
+    "score": 24,
+    "novelty_signature": "2.6|api",
+    "product_key": "seedance-2.6",
+    "event_tags": [
+      "api",
+      "availability"
+    ],
+    "pushed_at": "2026-12-22T01:28:31.885070+00:00"
+  },
+  {
+    "title": "小K播早报|OpenAI、Anthropic拟出售未公开模型访问权限 我国建立新药首发价格形成机制 - 财联社电报",
+    "title_key": "小k播早报openaianthropic拟出售未公开模型访问权限我国建立新药首发价格形成机制",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DMU1seWZzUHlyVXhvcWJmYmVqRk5oaTdLcXg5aWlna1Z3Vi1IU241UV94SmFuWmIwN0JpTTFBMW0yX1pMZ0E?oc=5",
+    "topic": "foundation_models",
+    "score": 22,
+    "novelty_signature": "价格",
+    "product_key": "",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-22T01:28:31.885070+00:00"
+  },
+  {
+    "title": "Mistral 5 对比 GPT-6.1 Sol：价格、评分与开放权重 - OrcaRouter",
+    "title_key": "mistral5对比gpt61sol价格评分与开放权重",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1laEFCM3VHQmFocnMtZXlJdUhHRWhGaFQxSEp1MGpYd2ItVjl3YTRsSmFyek00MWpxNW1EQnl1LUlvRHQtR0lmUk5tcmZrUVMzOWU0UFRzUW9LMFdmdFNFeld0Skt5Y2p4UEo3Ujh3?oc=5",
+    "topic": "foundation_models",
+    "score": 20,
+    "novelty_signature": "6.1|价格",
+    "product_key": "gpt-6.1-sol",
+    "event_tags": [
+      "availability",
+      "commercial"
+    ],
+    "pushed_at": "2026-12-22T01:28:31.885070+00:00"
+  },
+  {
+    "title": "AI早报 | OpenAI或将向部分客户开放处于开发阶段的AI模型；DeepSeek包揽全球AI大模型周调用榜前三 - Jiemian.com",
+    "title_key": "ai早报openai或将向部分客户开放处于开发阶段的ai模型deepseek包揽全球ai大模型周调用榜前三",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfQ1lSOVNXR2dBNFVHMXdIQTZTak1WXzVzWmI2MWZNQzNqdlNGZ1V2dkhFcDRBU3J1V1lLcUtvWFhiNnp5M1Jzc0RwLVlOUjBjMVVHekk5bEI?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-22T01:28:31.885070+00:00"
+  },
+  {
+    "title": "GPT-6.2 Cyber 开始向 Daybreak Red 发货，但仍未公布价格 - OrcaRouter",
+    "title_key": "gpt62cyber开始向daybreakred发货但仍未公布价格",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM0drODQtWmNOUE9UTkRIQ3Q2YVA5d19mR29TZ0pUUU5HTGdoR3JueDhJNG13UDZLTVlmc2JfWU9MV24yUmJVYlFGS2JvZ0dGVlJJNHdhdzhhbF8zTXhqN3pubXBCVjRmckphWFp3dk4xR2pObmtjMDFXekxlZnBQcDN5NktMZ19L?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "6.2|价格",
+    "product_key": "gpt-6.2",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2026-12-22T01:28:31.885070+00:00"
   }
 ]
