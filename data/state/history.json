@@ -1,16 +1,5 @@
 [
   {
-    "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践 - InfoQ.cn",
-    "title_key": "把ai编程智能体装进同一个工作台开源多agent调度平台milletcode实践",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFWGxHQzdkbHRobVByMWtQV1pEOEVoMEp2TnZreXd1c0pKVk1mREs0NlJZamhHNUVya3dqb1p3WHVZS0kzakNqdEJPcHFlbC1oZnNtU2hyV3paQ2JtWVE?oc=5",
-    "topic": "foundation_models",
-    "score": 16,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-12-08T02:03:44.623460+00:00"
-  },
-  {
     "title": "Midjourney发布V9图像模型：支持边输入边出图，新增“思考模式” - 凤凰网科技",
     "title_key": "midjourney发布v9图像模型支持边输入边出图新增思考模式",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uaDR3T0xsdVJDcU1wM3A5bFktZXRGcDJkQllaYWVXOTdWMkZBN2N4Sm9leDd4bEVKTl81S3N5Y1k0dHdzVUJqVVp0SW0?oc=5",
@@ -679,5 +668,99 @@
       "commercial"
     ],
     "pushed_at": "2026-12-22T01:28:31.885070+00:00"
+  },
+  {
+    "title": "广电要支持三大平台一起做付费ai短剧对抗红果 - 虎扑",
+    "title_key": "广电要支持三大平台一起做付费ai短剧对抗红果",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfX2JHYWFNNHo5dDMzZzRBOTRadmFuaHBDTnFoZ01kN1pvRUoyNDdSV0d3NHRSSTNaWXI0WS14NFhfU1d1TGgtOV9PenpLdw?oc=5",
+    "topic": "short_drama",
+    "score": 21,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability"
+    ],
+    "pushed_at": "2026-12-23T02:24:49.699468+00:00"
+  },
+  {
+    "title": "OpenAI发布GPT-Ada并推出Voyager计划，展示跨领域通用能力与实时机器人API方向 - 虎嗅网",
+    "title_key": "openai发布gptada并推出voyager计划展示跨领域通用能力与实时机器人api方向",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqWnNSNHhzVnZ2WC1mMzJyX1ZQSTNKcVFuXzk1UWhyMkhqTG5pT29USTlNQzNScFRwSHFNWGpTd09JVmNRVWY3OVFZMlVNdkRjYmVTSg?oc=5",
+    "topic": "foundation_models",
+    "score": 29,
+    "novelty_signature": "api",
+    "product_key": "",
+    "event_tags": [
+      "capability",
+      "release"
+    ],
+    "pushed_at": "2026-12-23T02:24:49.699468+00:00"
+  },
+  {
+    "title": "OpenAI推出新模型GPT-Ada 芯片设计及科学研究能力提升 - 财新",
+    "title_key": "openai推出新模型gptada芯片设计及科学研究能力提升",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVN3BLOVlkVEN1RFBfZUtwcGRyZXlzNUFmU0ozeVlMUldQclB0dTBpQ3ZhOFlBNmVhSWtEVks1VHgyZEpsbGRrZXZvemFDZzFmdGlPNkRwMmNHNjVy?oc=5",
+    "topic": "foundation_models",
+    "score": 25,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability",
+      "release"
+    ],
+    "pushed_at": "2026-12-23T02:24:49.699468+00:00"
+  },
+  {
+    "title": "OpenAI为ChatGPT新增金融服务功能 - 36Kr",
+    "title_key": "openai为chatgpt新增金融服务功能",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jcVlJUkJpRkdYTHB3c21NNW9tYm4ySm11V0xncEZ2a1l0dFZISXEtMDNHOUJYM2hXYVdUbE9SY015MldLd3hrTGpJQi1PMHJIeVFoRmg5N19UVzNtcEE?oc=5",
+    "topic": "foundation_models",
+    "score": 23,
+    "novelty_signature": "",
+    "product_key": "chatgpt",
+    "event_tags": [
+      "capability"
+    ],
+    "pushed_at": "2026-12-23T02:24:49.699468+00:00"
+  },
+  {
+    "title": "OpenAI向合作伙伴开放新模型GPT-Ada - 北京日报",
+    "title_key": "openai向合作伙伴开放新模型gptada",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPck1CQmhWamtDU1RLaDMtcTJVS0ZieGNIWmxvTjBtSkpsRkprZkhtbVhDSUNyY3ZtUzVQaWdtWTVxdFpyNFZSNzNSNzc4TnJBblFrZlBkSGNYSFFIa0pqajRmT2h2SXlxRW1qRmpVcjB6dEhXVjRQMUM5a1l4RHBRZQ?oc=5",
+    "topic": "foundation_models",
+    "score": 23,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability",
+      "release"
+    ],
+    "pushed_at": "2026-12-23T02:24:49.699468+00:00"
+  },
+  {
+    "title": "OpenAI开放更先进AI 游戏与芯片行业迎变革 - 文学城",
+    "title_key": "openai开放更先进ai游戏与芯片行业迎变革",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fbFladmZXNDNGdWhuMFFEdThFbnMwUXZONTdNbmI2aUM3M0RvS0FDY1pIMC1EZTdmd3JqejRhWFYxcng1NDBWOVk3dEk2QWhZaHNiS1p4UXdxeU9NU2UtVXB5azR3dVBT?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-23T02:24:49.699468+00:00"
+  },
+  {
+    "title": "OpenAI万级AI训练紧急叫停 重启仅开放64个 3个月内刹车41次引行业关注 - 36Kr",
+    "title_key": "openai万级ai训练紧急叫停重启仅开放64个3个月内刹车41次引行业关注",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByVE1sak55aVNGYURIWXNRNThReHM5dlR2NkYzQ0pjeWVPTWZoSUNYSWxjRkk0YmlOVlBRWEZtcy1aLWlmeDhYVmQxaWpReVF6cDBj?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-23T02:24:49.699468+00:00"
   }
 ]
