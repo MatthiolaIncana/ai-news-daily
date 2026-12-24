@@ -1,30 +1,5 @@
 [
   {
-    "title": "Midjourney发布V9图像模型：支持边输入边出图，新增“思考模式” - 凤凰网科技",
-    "title_key": "midjourney发布v9图像模型支持边输入边出图新增思考模式",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uaDR3T0xsdVJDcU1wM3A5bFktZXRGcDJkQllaYWVXOTdWMkZBN2N4Sm9leDd4bEVKTl81S3N5Y1k0dHdzVUJqVVp0SW0?oc=5",
-    "topic": "image_generation",
-    "score": 23,
-    "novelty_signature": "",
-    "product_key": "midjourney",
-    "event_tags": [
-      "capability",
-      "release"
-    ],
-    "pushed_at": "2026-12-10T03:07:39.375736+00:00"
-  },
-  {
-    "title": "OpenAI升级ChatGPT安全干预：自动警告、终止对话、限制账户访问_滚动新闻_财经 - 证券之星",
-    "title_key": "openai升级chatgpt安全干预自动警告终止对话限制账户访问滚动新闻财经",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02TGZkQ0QzbzlXeWVZb2hNTTlFTnFTazMtbVdvbGM3YnhTb3lyRkswZGpjQkRpSS1XR0NOenU4b1RVaUlrVy04VzBZUWRZNlJUWEtZMm9JalpiM2R2cE9iWQ?oc=5",
-    "topic": "foundation_models",
-    "score": 23,
-    "novelty_signature": "",
-    "product_key": "chatgpt",
-    "event_tags": [],
-    "pushed_at": "2026-12-10T03:07:39.375736+00:00"
-  },
-  {
     "title": "开源版剪映实测：可部署的Web视频编辑器应用边界与部署指南 - CSDN",
     "title_key": "开源版剪映实测可部署的web视频编辑器应用边界与部署指南",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zZ0FxSjdoZ3M5UTM4THJxUUJuRURDbzdhbVFuaXFqa0o4a0Q5Nm8xVXhiNEhLbnoyRXFxczRZdUNRbkV3RzYtV2hiWGJZMU0zSXREVVZseEh2S3o4VkFN?oc=5",
@@ -762,5 +737,19 @@
       "availability"
     ],
     "pushed_at": "2026-12-23T02:24:49.699468+00:00"
+  },
+  {
+    "title": "OpenAI奥特曼紧急发声！AI已出现质的变化“在一些重要方面比人更聪明”，提议美国设专门监管AI的联邦机构，并称OpenAI已大幅放缓能力提升速度（编辑：阿叶） - 搜狐网",
+    "title_key": "openai奥特曼紧急发声ai已出现质的变化在一些重要方面比人更聪明提议美国设专门监管ai的联邦机构并称openai已大幅放缓能力提升速度编辑阿叶",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUFzOTY2U2JmbkN1aU45VkVNLWE5UWZscUViWWdhU1hSSHlWbzZyMkxYOU5uY1VzcXA3NFNKODhyUG03QVQxZ2RFRXJId3F5OElHX1VXMGNUQjZBRmRUNzB0dm5fTVFhY291d2R6TnFDYVVDMWROWHRFTGM3UTdkejU5UGlTd3JF?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability",
+      "performance"
+    ],
+    "pushed_at": "2026-12-24T03:18:37.703221+00:00"
   }
 ]
