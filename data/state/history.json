@@ -751,5 +751,31 @@
       "performance"
     ],
     "pushed_at": "2026-12-24T03:18:37.703221+00:00"
+  },
+  {
+    "title": "GPT-6.3 Astra API 实战手册：为何 Token 计费理由更充分 - OrcaRouter",
+    "title_key": "gpt63astraapi实战手册为何token计费理由更充分",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZWdxOE5sWHlmY0cxdGM0bmZ0R3p5WjlkX2lCa0tQRkU0TWlvMzQtbE1NQVlVSUtXdmF6TksycUVkc044Z2hwaXJacTBEcXlRLVRwb3pHS0RkUHRvcS1hd2NaMHZKZUp4ampSVmZlX05HY2ItTG1NLWY5bDRMUkJ2QXRuQQ?oc=5",
+    "topic": "foundation_models",
+    "score": 21,
+    "novelty_signature": "6.3|api",
+    "product_key": "gpt-6.3-astra",
+    "event_tags": [
+      "api"
+    ],
+    "pushed_at": "2026-12-25T06:06:24.169640+00:00"
+  },
+  {
+    "title": "OpenAI将停止对Intel Mac的支持：2027年1月15日起执行 - 超能网",
+    "title_key": "openai将停止对intelmac的支持2027年1月15日起执行",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWTjF3TFBCb1g2VU5hVG9mTTBpWXBPYi1nb1dyUlNoSjdyVk9zZHJnMHFFbTdkR2xpY05GOFVWZW84RmcxSUhnQkRnSGs0QQ?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability"
+    ],
+    "pushed_at": "2026-12-25T06:06:24.169640+00:00"
   }
 ]
