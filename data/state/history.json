@@ -1,118 +1,5 @@
 [
   {
-    "title": "开源版剪映实测：可部署的Web视频编辑器应用边界与部署指南 - CSDN",
-    "title_key": "开源版剪映实测可部署的web视频编辑器应用边界与部署指南",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zZ0FxSjdoZ3M5UTM4THJxUUJuRURDbzdhbVFuaXFqa0o4a0Q5Nm8xVXhiNEhLbnoyRXFxczRZdUNRbkV3RzYtV2hiWGJZMU0zSXREVVZseEh2S3o4VkFN?oc=5",
-    "topic": "editing_automation",
-    "score": 18,
-    "novelty_signature": "",
-    "product_key": "剪映",
-    "event_tags": [],
-    "pushed_at": "2026-12-11T09:44:14.904056+00:00"
-  },
-  {
-    "title": "兑吧(01753)盘中涨超10%，AI短剧海外表现亮眼：热播榜TOP10独占5席，单周新增播放超1.2亿，多部获平台激励-证券之星 - 证券之星",
-    "title_key": "兑吧01753盘中涨超10ai短剧海外表现亮眼热播榜top10独占5席单周新增播放超12亿多部获平台激励证券之星",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iRWxxRnRtNTFtWldZUUU1aWFrOTRybGdlV201RDVpS2wtTTdzZ21iMGtKNnUza3l6anlFeE5BaHdjOHA1aXZwUVRSX0daUTBESTRsZjFTOEh1bWJyMUE?oc=5",
-    "topic": "short_drama",
-    "score": 21,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "capability"
-    ],
-    "pushed_at": "2026-12-11T09:44:14.904056+00:00"
-  },
-  {
-    "title": "今天，Claude王牌新功能全面开放了，OpenAI反手狙击 - 36氪",
-    "title_key": "今天claude王牌新功能全面开放了openai反手狙击",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxMklIVFVLaG5PRWpIT2kyUG1SOGRoMlZ4dkRrdWJNUEZHNGlTLWNoOUc3bklwQlVpd0paU3lsSlZCYjFUaTNhY0RrVjJ5dw?oc=5",
-    "topic": "foundation_models",
-    "score": 21,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "availability"
-    ],
-    "pushed_at": "2026-12-11T09:44:14.904056+00:00"
-  },
-  {
-    "title": "ChatGPT两种语音模式下线：所有语音对话自动迁移至GPT-Live体验 - 超能网",
-    "title_key": "chatgpt两种语音模式下线所有语音对话自动迁移至gptlive体验",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40cFdvcnBqM1JsNlJGWGFRamtMamlkSjNMaFJmMU1nVVB2eUxNc0tPM1FnWWRFY2NOZ2J4NDJyRl9RTzJVeFZ4RlJVMUdVdw?oc=5",
-    "topic": "foundation_models",
-    "score": 20,
-    "novelty_signature": "",
-    "product_key": "chatgpt",
-    "event_tags": [
-      "deprecation"
-    ],
-    "pushed_at": "2026-12-11T09:44:14.904056+00:00"
-  },
-  {
-    "title": "aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型 - CSDN",
-    "title_key": "aixcoder开源aixdecision4b决策模型超越jev114gpt6lunadecisions软件工程迎来决策sota模型",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBadU00d2dPRXh2WmFaVlZKaXo2OV9BbUxGRjR4enZ0U2lQeHVXdzltNkFaVHlZVXFTYk9mLURodXNXUXVlWFNvdHhFX2NweUVKaXdMT0VEcEhNSnhEZmc?oc=5",
-    "topic": "foundation_models",
-    "score": 17,
-    "novelty_signature": "",
-    "product_key": "gpt-6-luna",
-    "event_tags": [],
-    "pushed_at": "2026-12-11T09:44:14.904056+00:00"
-  },
-  {
-    "title": "Agnes Video 3.0 Preview 对比 Seedance 2.5：价格高出 7 倍 - OrcaRouter",
-    "title_key": "agnesvideo30preview对比seedance25价格高出7倍",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2x0OXB5UHRPWGJoWTlTWnJOSExoRXdqSmdXMWtYYVRhOFh5NldacXpsaHV4OGZQeGxEQmNQU1g1RE5idEpUSDlTTzFyTUpObFcwSFB1NUZJc05kNFktVkFPMVR0WVdRN2VxVUFyemJYV2I0d0tScjgwRVFxUng4SkJn?oc=5",
-    "topic": "seedance_video",
-    "score": 14,
-    "novelty_signature": "2.5|3.0|价格",
-    "product_key": "seedance-2.5",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-12-12T03:24:43.037971+00:00"
-  },
-  {
-    "title": "OpenAI发布GPT-6.3 Astra，支持持久模式长达24小时 提供者 Investing.com - 英为财情 Investing.com",
-    "title_key": "openai发布gpt63astra支持持久模式长达24小时提供者investingcom",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OdWJYX0RKcWJKWVdjUmJpZHQ1UElVSDZqaHBCLXgwa2M2SHRhSkFFTS15a2NwT1c0YVdRNVRqS1h6NldXbGpockRjM3pHTk1BOFZ2LVFlODk3MEtMY2o2RHNVS3RkMWJMMkczX2lYMkw?oc=5",
-    "topic": "foundation_models",
-    "score": 25,
-    "novelty_signature": "6.3",
-    "product_key": "gpt-6.3-astra",
-    "event_tags": [
-      "capability",
-      "release"
-    ],
-    "pushed_at": "2026-12-12T03:24:43.037971+00:00"
-  },
-  {
-    "title": "OpenAI发布旗舰模型GPT‑6.3 Astra，支持直接理解音视频和长时间执行任务 - Sohu",
-    "title_key": "openai发布旗舰模型gpt63astra支持直接理解音视频和长时间执行任务",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWWYtSkZMTzhsbnhRdG1fM3J2QzBfYUdwdFhxbEJoSkZZODJfazlZVU5SelV3X1FwRHlab3AzV3NYVkI5WmVyano4UC1xb0trb0RwbGZyMnZMelpDZUYzLUtaaDRoWWhjdEhIMG5fZjJMV083UGE5dG04ZXJUU0ZpOHo5aTJmbHdZQmlZ?oc=5",
-    "topic": "foundation_models",
-    "score": 22,
-    "novelty_signature": "6.3",
-    "product_key": "",
-    "event_tags": [
-      "capability",
-      "release"
-    ],
-    "pushed_at": "2026-12-12T03:24:43.037971+00:00"
-  },
-  {
-    "title": "GPT-6 Cyber 发现 81 个 Firefox 漏洞：Mozilla 修复了什么 - OrcaRouter",
-    "title_key": "gpt6cyber发现81个firefox漏洞mozilla修复了什么",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ueVN1VUdmWEVDYXlOUWFOVjR0cUIxeUFoc0Z1bk1VUldiajRScksteFFQeG9FQk5oUS1jbTlVakF2RHg0Tzd5RTUwN3JqVkNQa2ZseXRPODZjWEtPeWNfZm53QVd4MUszdTNEelRET1NVd3ljV2U4MElHbmY?oc=5",
-    "topic": "foundation_models",
-    "score": 17,
-    "novelty_signature": "",
-    "product_key": "gpt-6",
-    "event_tags": [],
-    "pushed_at": "2026-12-12T03:24:43.037971+00:00"
-  },
-  {
     "title": "Midjourney重磅升级，细节拉满，让摄影师恐惧 - 网易新闻客户端",
     "title_key": "midjourney重磅升级细节拉满让摄影师恐惧",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GQmZ0czA5bVUxdjdPcXBERllYb0Mza25FUWtmVHpEeUdUNjdmWTVucmZmYUtCbUpvWTAyNjBOaEFnUnRxUE9DYWY0Rkotb19PbWplMjlNaXF6dzgzMl9LMWJJNTI?oc=5",
@@ -777,5 +664,40 @@
       "capability"
     ],
     "pushed_at": "2026-12-25T06:06:24.169640+00:00"
+  },
+  {
+    "title": "docs: update README",
+    "title_key": "docsupdatereadme",
+    "link": "https://github.com/bilibili/Index-Translate/commit/80189cd6387ed7678a53f2a579dd6c5d76e75068",
+    "topic": "translation_localization",
+    "score": 18,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-26T05:57:14.349239+00:00"
+  },
+  {
+    "title": "喜马拉雅首推AI漫剧激励计划:开放百部IP,上亿流量 - 流媒体网",
+    "title_key": "喜马拉雅首推ai漫剧激励计划开放百部ip上亿流量",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5scmdvZWkwTnZkNlJQbE5rZ0wtREhvV2ZZQjJsLVludl9iRXJ3OE9YVVNGOUpTNjRqaVpQOXRkUUpwQWZnZ2FiWU9jQ3I1QjVVTm9haTZmYng?oc=5",
+    "topic": "short_drama",
+    "score": 17,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-26T05:57:14.349239+00:00"
+  },
+  {
+    "title": "号称对标GPT-Ada水平，英伟达开源AI摄制组，但40秒短片就花费至少4519美元 - 全天候科技",
+    "title_key": "号称对标gptada水平英伟达开源ai摄制组但40秒短片就花费至少4519美元",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qakV3SjJsUmhwY0tjblJfY01lZ2RPSWRSclpIdkhMQVBaMHU3ZWtESUxYYjhJU2tmVnlPT3hJaFpFWk45RFdvaEFn?oc=5",
+    "topic": "foundation_models",
+    "score": 17,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-26T05:57:14.349239+00:00"
   }
 ]
