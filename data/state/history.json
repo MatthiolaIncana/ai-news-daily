@@ -1,55 +1,5 @@
 [
   {
-    "title": "Midjourney重磅升级，细节拉满，让摄影师恐惧 - 网易新闻客户端",
-    "title_key": "midjourney重磅升级细节拉满让摄影师恐惧",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GQmZ0czA5bVUxdjdPcXBERllYb0Mza25FUWtmVHpEeUdUNjdmWTVucmZmYUtCbUpvWTAyNjBOaEFnUnRxUE9DYWY0Rkotb19PbWplMjlNaXF6dzgzMl9LMWJJNTI?oc=5",
-    "topic": "image_generation",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "midjourney",
-    "event_tags": [],
-    "pushed_at": "2026-12-13T08:36:32.194220+00:00"
-  },
-  {
-    "title": "OpenAI新王GPT-6.3 Astra震撼发布！大幅超越Fable 5.2 ，成本仅为1/10 - 新浪网",
-    "title_key": "openai新王gpt63astra震撼发布大幅超越fable52成本仅为110",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lamlUdDFuS0xUa0k1cUt6VHdud05FSlpmNU1FMU1zRmZOam5tcks0WjFsbjdXT0NXRFpFT3lUTVFUVkN0MmxRZTJiUW1jX1dzM1NEVzRHM1ZjSlU3R1BPZFRIVnZHQngteGRQWi1ETzByZ09Sbm1sSmlaWjQzTVU?oc=5",
-    "topic": "foundation_models",
-    "score": 23,
-    "novelty_signature": "5.2|6.3",
-    "product_key": "gpt-6.3-astra",
-    "event_tags": [
-      "commercial",
-      "release"
-    ],
-    "pushed_at": "2026-12-13T08:36:32.194220+00:00"
-  },
-  {
-    "title": "GPT-6.3 Sol：2026 年价格、评分与发布概率 - OrcaRouter",
-    "title_key": "gpt63sol2026年价格评分与发布概率",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RM2FENjBJVWp2REZsRDQ1M3NKaVN1MVVvYV9SRHYyYW12Mm5PMWtIc1NVSF8zOXNUYjhGdTJma0ZsZXRmaFpDck45ZHgzSkkyZkdRNlVRZVRaeUFoOHk3QUVSdm5rN1BlX2ZOVWxVMmJfNXVS?oc=5",
-    "topic": "foundation_models",
-    "score": 21,
-    "novelty_signature": "6.3|价格",
-    "product_key": "gpt-6.3-sol",
-    "event_tags": [
-      "commercial",
-      "release"
-    ],
-    "pushed_at": "2026-12-13T08:36:32.194220+00:00"
-  },
-  {
-    "title": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验 - 36Kr",
-    "title_key": "升级版黎曼猜想被ai证明openai连甩12篇论文攻向数学圣杯mit数学家火速核验",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BZGFFX1dzMXBWMzVHVjRYLUpmdFVlRjBqaEFoVkF1SXFaRE45ejIyYlhla3Q5azA1N0pieGRxZnJkWWZjMGRFeGpabVBqQQ?oc=5",
-    "topic": "foundation_models",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-12-13T08:36:32.194220+00:00"
-  },
-  {
     "title": "Seedance 2.0 API折扣哪家强？实测5家平台省下的钱够喝一年奶茶 - CSDN",
     "title_key": "seedance20api折扣哪家强实测5家平台省下的钱够喝一年奶茶",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UQzFneEFZZWhaSlhzTnpUNE1FMHVOZDhSSHNrcE5RLWh4aDFsTGlpdkNwQmQ5bEYzTTBhTEVQTE9IcmM0cldmUWNhVm9CRzBnNDV3SE5NWEV1N092alE?oc=5",
@@ -699,5 +649,45 @@
     "product_key": "",
     "event_tags": [],
     "pushed_at": "2026-12-26T05:57:14.349239+00:00"
+  },
+  {
+    "title": "剪映开放MCP引发相关讨论 Codex Skill与MCP关系解析 - 微博",
+    "title_key": "剪映开放mcp引发相关讨论codexskill与mcp关系解析",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jdlI1NjcyUXdKcW9pb3NpZjR6TjA3SHlnb3hQa1c5Ml9CLUZaMksxMWtwUlY1d0JoaEpab3BSSWNNdW1fd0VWcEg1ZEVodXRCaEVGZkVEOHB1SVRPbFdaMWk4TlpjZHJ1eXVoSDdoNA?oc=5",
+    "topic": "editing_automation",
+    "score": 21,
+    "novelty_signature": "",
+    "product_key": "剪映",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-28T01:10:09.670820+00:00"
+  },
+  {
+    "title": "OpenAI 的语音模型：ChatGPT 与 Codex，暂无 API - OrcaRouter",
+    "title_key": "openai的语音模型chatgpt与codex暂无api",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12UG9EY1Z2MzhaQ3dSSTh3X0xrRjJOWGR3UWZYbzc5WEhNREJYMVlkVG4zdU9ObE9HVExpZ3FCQXRCdE1jT3haNks4VC1sVlBHRWV6OEdORy1pWGlmdkRHVGhqb0N0aGhYc0pEaklsT1ZSdEJIYm9VOQ?oc=5",
+    "topic": "foundation_models",
+    "score": 29,
+    "novelty_signature": "api",
+    "product_key": "chatgpt",
+    "event_tags": [
+      "api"
+    ],
+    "pushed_at": "2026-12-28T01:10:09.670820+00:00"
+  },
+  {
+    "title": "物理AI&机器人产业周报：penAI发布GPT-Ada，机器人控制为其核心能力_行业研究_研报 - 证券之星",
+    "title_key": "物理ai机器人产业周报penai发布gptada机器人控制为其核心能力行业研究研报",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yS09GMmxBOHFTYXRkMERJd2F5bDlaYzc4V3RJdWw5b1dIWXBmTDhaYW81dVdPaS0zMC1qLXQ5d3Q2Q21waXRZOHNSaV9NVFgzaHg4NVBmRUstUkNzR0RVNkJ3?oc=5",
+    "topic": "foundation_models",
+    "score": 17,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability",
+      "release"
+    ],
+    "pushed_at": "2026-12-28T01:10:09.670820+00:00"
   }
 ]
