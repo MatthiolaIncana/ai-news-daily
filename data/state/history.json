@@ -689,5 +689,70 @@
       "release"
     ],
     "pushed_at": "2026-12-28T01:10:09.670820+00:00"
+  },
+  {
+    "title": "新黄果AI短剧开放创作推广与全球合作- 科技快讯 - 智电网",
+    "title_key": "新黄果ai短剧开放创作推广与全球合作科技快讯",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBieFJqSkhpVHJhd0tTU1FqY2RUQTBqa1hxb0Z6NWUxRGV5ck5hVFQ3U3NlT1A1M0VfNTg3YUFuNi1UWGZ3TjZTSXItMkxFSlVrRVd6Mm01cGY?oc=5",
+    "topic": "short_drama",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-29T02:26:25.902057+00:00"
+  },
+  {
+    "title": "OpenAI为Codex Cloud新增iPhone应用实时预览：无需Mac、Xcode - 凤凰网科技",
+    "title_key": "openai为codexcloud新增iphone应用实时预览无需macxcode",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yajZYYW9MZjFZdlh0U0IwckxJT255NXNHU0xWNW9WOGVRZ0N0R3hkRWtqZUVibDBEeTRhQ19LMlFPMmViSzFxTklfbmE?oc=5",
+    "topic": "foundation_models",
+    "score": 24,
+    "novelty_signature": "",
+    "product_key": "codex",
+    "event_tags": [
+      "capability"
+    ],
+    "pushed_at": "2026-12-29T02:26:25.902057+00:00"
+  },
+  {
+    "title": "苹果诉OpenAI商业秘密案获法院部分支持 - DoNews",
+    "title_key": "苹果诉openai商业秘密案获法院部分支持",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DS0dXUC1RUktKZkRoYkMxVVF5N1RpYVR5ZkNvLXhVVFlzUmpwWHhjdkxmWWNQQ1pYOExQMUFpNUFxOHF0enBMRTN4NWlWR1Z2dnA5U0xCbFg4Mnc3MHc?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability"
+    ],
+    "pushed_at": "2026-12-29T02:26:25.902057+00:00"
+  },
+  {
+    "title": "操作速度最高提升26倍！OpenAI总裁力挺Skydive：使用它就是活在未来 - 驱动之家",
+    "title_key": "操作速度最高提升26倍openai总裁力挺skydive使用它就是活在未来",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02OHlkOEhMNk5NcVVwdkhpT0RXY29oN19OaVVUZW0tUlB4RE5KTTIxaHJEcm1DbEVGdUVDOGM3SEtNbHlqVnFHazNkMXpKNGdlZXAzUzM2Wmc?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "performance"
+    ],
+    "pushed_at": "2026-12-29T02:26:25.902057+00:00"
+  },
+  {
+    "title": "OpenAI开放iPhone用户自制App权限 苹果审核机制迎巨大挑战 - 36Kr",
+    "title_key": "openai开放iphone用户自制app权限苹果审核机制迎巨大挑战",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBReURldFJTZ1lfYmlhYXAxMFh1OFNpTHZMTXJLUENBYm1aYWNrb0xicGxlcUtCTkxKQ3BjUXhWOURZaTVhcjdNMTJnR0N1YkxqYi1N?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "availability"
+    ],
+    "pushed_at": "2026-12-29T02:26:25.902057+00:00"
   }
 ]
