@@ -638,5 +638,54 @@
       "commercial"
     ],
     "pushed_at": "2026-12-30T07:56:41.091477+00:00"
+  },
+  {
+    "title": "多语言翻译模型开源新进展：轻量化与高性能如何兼得？ - Baidu AI Cloud",
+    "title_key": "多语言翻译模型开源新进展轻量化与高性能如何兼得",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtQTZGX2FMU19Bd2xQTlpJZ0twWWd6d0FhVU9BVXdCaFVoaGZzbFRXaXhuYkNCRzRKVW11WEZiamdMd01tSmhBeWdKSF9EZGNsUVBYbFdfQ2FoQ0k?oc=5",
+    "topic": "translation_localization",
+    "score": 23,
+    "novelty_signature": "量化",
+    "product_key": "",
+    "event_tags": [
+      "quantization"
+    ],
+    "pushed_at": "2026-12-31T02:45:14.292967+00:00"
+  },
+  {
+    "title": "多语言翻译模型开源新趋势：技术突破与生态共建 - Baidu AI Cloud",
+    "title_key": "多语言翻译模型开源新趋势技术突破与生态共建",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xSzlCOVBWc1l0VWZmRGdhTzYwcWVwcmJuWEdSYW1nU2U3emNvbkJIdTVOWlZmUThUbXVsOWVNSUc2T0haM3pRNzFUY0c3ajE5VWZXZGY1QzY4RHM?oc=5",
+    "topic": "translation_localization",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2026-12-31T02:45:14.292967+00:00"
+  },
+  {
+    "title": "超过GPT-6.2-Astra！小米机器人模型登顶，近期开源！ - 搜狐网",
+    "title_key": "超过gpt62astra小米机器人模型登顶近期开源",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk1aNTA4V2JkemY5N2h5Rl9LY29ESTZpenNBV25JMkRwYU0zdHZNaExwSnR4UGptRUdVSndSRmp1LWlZLUJyZktMMEc4Q08tMmd0VDZtNUdLQ2c5aXhmS2xPVEpQZ3AzV0E3aG9qQ0lmXzY5bkl0WXVkN0VwQXpKVFdrTHNEMmQ3clNMYg?oc=5",
+    "topic": "foundation_models",
+    "score": 17,
+    "novelty_signature": "6.2",
+    "product_key": "gpt-6.2",
+    "event_tags": [],
+    "pushed_at": "2026-12-31T02:45:14.292967+00:00"
+  },
+  {
+    "title": "TestMu AI 推出 TestMu Embody Runners，支持在 Linux 及 macOS 上运行 GitHub Actions 工作流 - 美通社",
+    "title_key": "testmuai推出testmuembodyrunners支持在linux及macos上运行githubactions工作流",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkTmV3OXl0Zi1rTmZpUkZ2Z0NiemFRS1VqNEpCRW1ScUVQZzIteGktTW5YazVYQmJPWGVzVHVwdHhSSi1YOVFLeWNadkJFTGNRRVpGdWZhTQ?oc=5",
+    "topic": "github_tools",
+    "score": 21,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [
+      "capability",
+      "release"
+    ],
+    "pushed_at": "2026-12-31T02:45:14.292967+00:00"
   }
 ]
