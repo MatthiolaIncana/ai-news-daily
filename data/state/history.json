@@ -1,182 +1,5 @@
 [
   {
-    "title": "同行都在降价，字节高管：便宜没好货，用户只为价值买单|Seedance 2.6|字节跳动|火山引擎|谭待|价格战_新浪新闻 - 手机新浪网",
-    "title_key": "同行都在降价字节高管便宜没好货用户只为价值买单seedance26字节跳动火山引擎谭待价格战新浪新闻",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpaVZDaElMRnduWnJUa0xHZERTNWdUTzVsZ3lrengxXzN0MmVmdVBSajRRRVNNWE92M09NZGFHZTVsZW5Vdi00VDFqQVlsYXNnY2VFYlc3dlljZmRQdzRCbkZhYw?oc=5",
-    "topic": "seedance_video",
-    "score": 22,
-    "novelty_signature": "2.6|价格",
-    "product_key": "seedance-2.6",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "火山引擎总裁谭待：Seedance 3.0预计春节前后发，视频模型不存在价格战 - 智东西",
-    "title_key": "火山引擎总裁谭待seedance30预计春节前后发视频模型不存在价格战",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XSWdrbnJJZHpNYUNCQ1loVEN5MmZFSzVZUWhmbURRNkxiemdYb0FVZWY5WEtlOWVGRk9tY1JCQWxpNWVZMkNreA?oc=5",
-    "topic": "seedance_video",
-    "score": 20,
-    "novelty_signature": "价格",
-    "product_key": "seedance-3.0",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "火山引擎称算力比较紧张 视频模型价格战不会影响Seedance - 财新",
-    "title_key": "火山引擎称算力比较紧张视频模型价格战不会影响seedance",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91c3Rqc3I3M2x2NS1kekZNZVpSZ3EzRTBZTjctR1NTOHpUOHVJa0FTOHFkWHhwZUJfeXlfWlJ6QVBieUpmaWd2UzZVZTZxeDNOME80WXlSSXpGN3FoVVdVdUVhWlU?oc=5",
-    "topic": "seedance_video",
-    "score": 20,
-    "novelty_signature": "价格",
-    "product_key": "seedance",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "Merge pull request #43 from yousizaitianqiong/fix/video-dub-audio-input",
-    "title_key": "mergepullrequest43fromyousizaitianqiongfixvideodubaudioinput",
-    "link": "https://github.com/bilibili/Index-Translate/commit/4802ca0220d567c292739658002e203eb290229f",
-    "topic": "translation_localization",
-    "score": 21,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "Merge pull request #44 from bilibili/fix/qwen3-audio-5-6-boundaries",
-    "title_key": "mergepullrequest44frombilibilifixqwen3audio56boundaries",
-    "link": "https://github.com/bilibili/Index-Translate/commit/b1803de75e452e4d0a7a2a6dc78254679588970e",
-    "topic": "translation_localization",
-    "score": 20,
-    "novelty_signature": "5.6.0",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "fix(inference): add optional Qwen3-Omni audio attention patch for Tra…",
-    "title_key": "fixinferenceaddoptionalqwen3omniaudioattentionpatchfortra",
-    "link": "https://github.com/bilibili/Index-Translate/commit/74c68bcbb400e44faf8c54c3e6b723aee48b1c0d",
-    "topic": "translation_localization",
-    "score": 19,
-    "novelty_signature": "5.6.0",
-    "product_key": "",
-    "event_tags": [],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "fix(video-dub): preserve dubbed audio for audio-only inputs",
-    "title_key": "fixvideodubpreservedubbedaudioforaudioonlyinputs",
-    "link": "https://github.com/bilibili/Index-Translate/commit/52d81768aed24cbb26af9b1964fb7bdd17b2333d",
-    "topic": "translation_localization",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "availability"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "P-Image-2 对比 GPT Image 2.6：价格下限 vs AA 领先者 - OrcaRouter",
-    "title_key": "pimage2对比gptimage26价格下限vsaa领先者",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWLTREb1lEMlhjaUV2eTF5Qk80czdXMGo3SzZCX3otUHF1NFVpd1d6NnJTWm4yeVJRcEQwTkp3MkYxSzVpeGItTHdQM3NqR1Z1YXlKa1dFQTFaMVhoLU40ZUJ4R1pPU09jcnBXeENvQnQ?oc=5",
-    "topic": "image_generation",
-    "score": 13,
-    "novelty_signature": "2.6|价格",
-    "product_key": "",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "谷歌Gemini电脑操控免费开放，OpenAI Skydive的100美元订阅还撑得住吗 - 凤凰网科技",
-    "title_key": "谷歌gemini电脑操控免费开放openaiskydive的100美元订阅还撑得住吗",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2UE84UmpFSG44ZDBQZUdKMFVPTk1hdmEzV1l5eFRFYlF3amlYbXNRdWlhcTN4MXNJbXZVWmhOSWQtS0ZmSmgzOEZGdkQ?oc=5",
-    "topic": "foundation_models",
-    "score": 21,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "availability"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "让Agent操控物理设备，Anthropic和Arm一起造了个通用“接口” - 36氪",
-    "title_key": "让agent操控物理设备anthropic和arm一起造了个通用接口",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wcVUxQ1hNTEdydk9aN2ZLVWd1Vl9TMENLaGpqamp2elRRVlh3YTdsanVYMzVSdUh2VHY5M2s4TWVrOV9COE1QZEY2NnJlQQ?oc=5",
-    "topic": "foundation_models",
-    "score": 21,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "api"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "OpenAI发布语音操控电脑工具Skydive，隐私与成本担忧待解 - 凤凰网科技",
-    "title_key": "openai发布语音操控电脑工具skydive隐私与成本担忧待解",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tcFN5SE1mc0dkb2J2Z0RxY2FuVVJ6YmNYb2tRNWk3N2ZPRFhqVENySTJPYWlZaThBMHpzZlp6eS1yRGlobk1fdTBFcVc?oc=5",
-    "topic": "foundation_models",
-    "score": 19,
-    "novelty_signature": "",
-    "product_key": "",
-    "event_tags": [
-      "commercial",
-      "release"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "Gemini Titanium 对比 GPT-6 Cyber：Token 价格仅为三分之一 - OrcaRouter",
-    "title_key": "geminititanium对比gpt6cybertoken价格仅为三分之一",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQ2NDcDRGel9fb0NwTlRuOUZPUGdHMVQ5czZ6ZEwxd29aN1VuWGZ0UHJRUjhWWUNZR0E2dDhhNHNnbTBBMVlpRnB0bW8yblc0RW80dHo3RlBQMktBdFVrYjFydzFmcF80T1UwVHdSMnBSRzRDdHc?oc=5",
-    "topic": "foundation_models",
-    "score": 17,
-    "novelty_signature": "价格",
-    "product_key": "gpt-6",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "Gemini Titanium 对比 GPT-6.2 Sol：3 倍价格，3.9 分 - OrcaRouter",
-    "title_key": "geminititanium对比gpt62sol3倍价格39分",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1COFM3WG40N2hIQ0F0MXRsQWJ1VllDNWo3bkFWU3BNMFBuX3BaZGphZm0tVWE5cFFUUmJKNUpESERCNy1na0tJTy1iU0kwSTUzOWRWeXZzV3VWN19qa1pabENjX0NKN0JXV19LZ3d3ZzV3UVpldHc?oc=5",
-    "topic": "foundation_models",
-    "score": 17,
-    "novelty_signature": "3.9|6.2|价格",
-    "product_key": "gpt-6.2-sol",
-    "event_tags": [
-      "commercial"
-    ],
-    "pushed_at": "2026-12-17T05:55:52.923234+00:00"
-  },
-  {
-    "title": "NemoChonk 对比 GPT-6.3 Astra：开放权重，便宜 76 倍 - OrcaRouter",
-    "title_key": "nemochonk对比gpt63astra开放权重便宜76倍",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10OHk3ZmVkVUdtQnAyNkV3Z3NIWHhFQzIxMzFEd0JSaVR3c2ZEOFpLdzd5Mm1ULXZQTDNoazhwTzJheWMzMm9Lc3MwSEk0WnFhSVlEcllrVDZXbndjanZuQTBuMG50aW92VzlJZUhoaUg?oc=5",
-    "topic": "foundation_models",
-    "score": 16,
-    "novelty_signature": "6.3",
-    "product_key": "gpt-6.3-astra",
-    "event_tags": [
-      "availability"
-    ],
-    "pushed_at": "2026-12-18T02:21:52.551270+00:00"
-  },
-  {
     "title": "字节Seedance 2.6开放API：取消480p与样片模式，Flash版大降近四成贴齐阿里 - BlockBeats",
     "title_key": "字节seedance26开放api取消480p与样片模式flash版大降近四成贴齐阿里",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TYUk1WkNWTTQxWHNhX0xtTXJ1R1FyUmdJQ0NyOWpSb1V6dHdRVXVFVDBfcmFWMHBCRkdoSUNPM0pJSm9sNGNRTUhxSFBfZGlyTUZsWjRn?oc=5",
@@ -687,5 +510,148 @@
       "release"
     ],
     "pushed_at": "2026-12-31T02:45:14.292967+00:00"
+  },
+  {
+    "title": "消息称字节将于春节前后推出Seedance 3.0，支持对话式视频编辑 - 动点科技",
+    "title_key": "消息称字节将于春节前后推出seedance30支持对话式视频编辑",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUtSRTVMeXhORHdqMFd0TG1yTlZ0bHZBeFV3U2djVGdEYlhYQl9XVnhfVGtGZEZzY1g4UmFFVWMwQm0zR1owNnhkZ25iQmVZbmZTTlJVUWhKMElZX3RMd1ZjamZ3VnB6ZWV2STlqT1pSY203Q1B4ZGx0QmdxNUFRZnNDMUVLWTJrVldvQUVEQ0pfLXpD?oc=5",
+    "topic": "seedance_video",
+    "score": 20,
+    "novelty_signature": "3.0",
+    "product_key": "seedance-3.0",
+    "event_tags": [
+      "capability",
+      "release"
+    ],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "Merge pull request #55 from cdzdd/fix/subtitle-cues",
+    "title_key": "mergepullrequest55fromcdzddfixsubtitlecues",
+    "link": "https://github.com/bilibili/Index-Translate/commit/7b89713a4eb835951b137d3eeb5225f1a61be2b9",
+    "topic": "translation_localization",
+    "score": 23,
+    "novelty_signature": "benchmark",
+    "product_key": "",
+    "event_tags": [
+      "quality"
+    ],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "Merge pull request #60 from cdzdd/fix/multiline-subtitles",
+    "title_key": "mergepullrequest60fromcdzddfixmultilinesubtitles",
+    "link": "https://github.com/bilibili/Index-Translate/commit/44608e2a51b4821b3407d8c6b5b651a8c66949c5",
+    "topic": "translation_localization",
+    "score": 21,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "Merge pull request #57 from Navi-Lee/fix/selection-mode-timer",
+    "title_key": "mergepullrequest57fromnavileefixselectionmodetimer",
+    "link": "https://github.com/bilibili/Index-Translate/commit/b76d3b424f753c27bdb23f6de344a3d6d4605a30",
+    "topic": "translation_localization",
+    "score": 20,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "Merge pull request #50 from cdzdd/fix/ffmpeg-silencedetect-failure",
+    "title_key": "mergepullrequest50fromcdzddfixffmpegsilencedetectfailure",
+    "link": "https://github.com/bilibili/Index-Translate/commit/6f59a0ec23cbd6fde8d45c8bf9d2ccb08434ac64",
+    "topic": "translation_localization",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "AI短剧算力成本半年从每分钟500元降至60元，模型迭代与价格战重塑制作流程 - 虎嗅网",
+    "title_key": "ai短剧算力成本半年从每分钟500元降至60元模型迭代与价格战重塑制作流程",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3cVFpb040VEQxbDBxWVZBRkJ4dFhWVG1DdUhCd09nZTdvT2NhR1ByTWlwM25CaFl3RDAtY1Y2SHpHRkl0N0dSemlNQ0kzRGNXbWhIbzJIQXZzNExi?oc=5",
+    "topic": "short_drama",
+    "score": 19,
+    "novelty_signature": "价格",
+    "product_key": "",
+    "event_tags": [
+      "commercial"
+    ],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被告破产？ - 搜狐网",
+    "title_key": "chatgpt桌面版被曝偷传本地代码openai致歉并紧急修复网友为何还没被告破产",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQelItc3J0ZnpObTE5U0NkMVg3RjFSMkZHUWdDRWhyMmxiS1NKYzRoRUVPZEtNVVBrcHBOODIyT09QU1hKV21yMEFrM1BzU1BkUHJva1NJTm9rVGl2dzdpU1AxYm9aMVFTOHdTM2VZaGJYM2xRWUtmQVl0Y1lBeDJTVmpTNDMtcVRo?oc=5",
+    "topic": "foundation_models",
+    "score": 25,
+    "novelty_signature": "",
+    "product_key": "chatgpt",
+    "event_tags": [],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "挑战爱因斯坦与诺奖得主：OpenAI跨年夜“掀桌子”，开源55篇AI研究手稿 - 凤凰网科技",
+    "title_key": "挑战爱因斯坦与诺奖得主openai跨年夜掀桌子开源55篇ai研究手稿",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YekUxTkxudWlEVzhfdWw2MG5JNDNNZFZZd0xVUHhZbFBfNnQ0dzV5emhIRWc1Ynl5MVZxVHlQOElXMnZudFVUUWtxUmo?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "openai-python v3.77.0 新增模型分页功能 - remio",
+    "title_key": "openaipythonv3770新增模型分页功能",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYzFtdWpBa2REOHpLRm9pNFJvR2ZseGdEbWltVG02eFZBbEVwSldra05iMkQ4dHgwSUdMOWhRZENsRUNLYTRyMEhDcWphSjd5N2FoOTRyV09qUEJSenA0SDZDZTFyek1ROGxrUDF1M0R0SWdFenROMkZrSHFiY205UmtR?oc=5",
+    "topic": "foundation_models",
+    "score": 19,
+    "novelty_signature": "v3.77.0",
+    "product_key": "",
+    "event_tags": [
+      "capability"
+    ],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "Perplexity CLI 支持导入 Claude Code 和 Codex 会话 - remio",
+    "title_key": "perplexitycli支持导入claudecode和codex会话",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYzUzNiZU05U2ZqQUswR1VYUGR3Vk5fMlYxb25nVEdMcUZBeG9yMzl5dHpPOUYtbWdvbXZaSGs3X2RsUURXRzNCM21nR1gyOU4yX2R5S0lpbWZIblU4QUpnMDBaVkhpV0ZIeUpxa0xnWnVkRVlHcHBWeDhDU2dDanlKVDcycnQ4R3JVTkRfZw?oc=5",
+    "topic": "foundation_models",
+    "score": 18,
+    "novelty_signature": "",
+    "product_key": "claude-code",
+    "event_tags": [
+      "capability"
+    ],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "GitHub Actions 安全修复导致工作流受阻 - remio",
+    "title_key": "githubactions安全修复导致工作流受阻",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOG53MDd5YWljY1BCMDJVVmY5SnRkMDJPSVYyWmlWd05OODNUN1BsdUpZVXVtZzdPX1BRb0VaUmtfVWRFOHk2UU1kWWdpajhEckVER29tSVpvLXZjTS1jQXBQb0hCdjFvTDV4VUJNT3RidzFmLXZLZ2R3VkppUWx2cWs3UEVKQQ?oc=5",
+    "topic": "github_tools",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
+  },
+  {
+    "title": "GitHub Actions安全漏洞紧急修复，工作流该查哪些地方 - Pasquale Pillitteri",
+    "title_key": "githubactions安全漏洞紧急修复工作流该查哪些地方",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS2o0b3N1Z21vR05DLUhIVURROVlBMWtieHY2TTJNNExWOGc4X2hkdlprQ3ZSVlJEeEtibEtFVk51ejk5OFFSeHVlNFZjRmUzYjdQVG9mUlpGaFd5WlVERnNFVUc2Zm9hWTBGTllWZnNBQ3h6MlBvVXhzX29FNXNmMXllWjk3b2Z0dW9TTW1waFhuc3lVY0Nz?oc=5",
+    "topic": "github_tools",
+    "score": 19,
+    "novelty_signature": "",
+    "product_key": "",
+    "event_tags": [],
+    "pushed_at": "2027-01-01T08:25:13.522589+00:00"
   }
 ]
